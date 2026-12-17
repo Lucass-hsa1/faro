@@ -34,8 +34,8 @@ export class Aparelho {
     this.parado = matchMedia('(prefers-reduced-motion: reduce)').matches
     this.gl = new T.WebGLRenderer({ canvas: tela, antialias: true, stencil: true, powerPreference: 'high-performance' })
     this.gl.toneMapping = T.ACESFilmicToneMapping; this.gl.toneMappingExposure = 1.05
-    const pm = new T.PMREMGenerator(this.gl); this.cena.environment = pm.fromScene(new RoomEnvironment(), 0.03).texture; this.cena.environmentIntensity = 0.62; pm.dispose()
-    const sol = new T.DirectionalLight('#fff1d8', 2.6); sol.position.set(-4, 6, 7); const rebote = new T.DirectionalLight('#bfe3ff', 0.7); rebote.position.set(5, -2, 4); this.cena.add(sol, rebote)
+    const pm = new T.PMREMGenerator(this.gl); this.cena.environment = pm.fromScene(new RoomEnvironment(), 0.03).texture; this.cena.environmentIntensity = 0.5; pm.dispose()
+    const sol = new T.DirectionalLight('#fff1d8', 1.5); sol.position.set(-4, 6, 7); const rebote = new T.DirectionalLight('#bfe3ff', 0.7); rebote.position.set(5, -2, 4); this.cena.add(sol, rebote)
     this.montarFundo(); this.montarCabeca(); this.montarIris(); this.montarCabo(); this.montarLente(); this.cena.add(this.corpo)
     this.ligarPonteiro(); new ResizeObserver(() => this.medir()).observe(tela); this.medir(); this.gl.setAnimationLoop(() => this.quadro())
     document.addEventListener('visibilitychange', () => this.gl.setAnimationLoop(document.hidden ? null : () => this.quadro()))
@@ -60,10 +60,10 @@ export class Aparelho {
   private osso = new T.MeshPhysicalMaterial({ color: '#efe4cc', roughness: 0.5, clearcoat: 0.5, clearcoatRoughness: 0.3 })
   private escuro = new T.MeshStandardMaterial({ color: '#12211f', roughness: 0.6, metalness: 0.4 })
 
-  private torno(p: [number, number][], m: T.Material) { const g = new T.Mesh(new T.LatheGeometry(p.map(([r, z]) => new T.Vector2(r, z)), 120), m); g.rotation.x = Math.PI / 2; return g }
+  private torno(p: [number, number][], m: T.Material) { m.side = T.DoubleSide; const g = new T.Mesh(new T.LatheGeometry(p.map(([r, z]) => new T.Vector2(r, z)), 120), m); g.rotation.x = Math.PI / 2; return g }
   private montarCabeca() {
     const casca = this.torno([[1.62, -0.36], [2.12, -0.36], [2.24, -0.28], [2.3, -0.12], [2.3, 0.04], [2.24, 0.16], [2.1, 0.2]], this.esmalte)
-    const labio = this.torno([[1.6, -0.3], [1.6, 0.1], [1.63, 0.17], [1.7, 0.2], [1.74, 0.18]], this.cobre); (labio.material as T.Material).side = T.DoubleSide
+    const labio = this.torno([[1.6, -0.3], [1.6, 0.1], [1.63, 0.17], [1.7, 0.2], [1.74, 0.18]], this.cobre)
     this.corpo.add(casca, labio)
     // aro serrilhado: gira para trocar de ficha
     this.aro.add(this.torno([[1.74, 0.12], [1.76, 0.27], [1.82, 0.31], [2.02, 0.31], [2.08, 0.26], [2.1, 0.12]], this.osso))
@@ -158,7 +158,7 @@ export class Aparelho {
     this.gl.setPixelRatio(Math.min(devicePixelRatio, 2)); this.gl.setSize(w, h, false); this.cam.aspect = w / h
     // a área livre (sem os painéis) vem do CSS
     const e = getComputedStyle(this.tela), livre = { x: parseFloat(e.getPropertyValue('--livre-x')) || 0, w: parseFloat(e.getPropertyValue('--livre-w')) || 1 }
-    const altura = 6.5, largura = 5.4, d = Math.max(altura, largura / ((w * livre.w) / h)) / (2 * Math.tan((15 * Math.PI) / 180)); this.cam.position.set(0, 0, d); this.cam.setViewOffset(w, h, -livre.x * w, 0, w, h); this.cam.updateProjectionMatrix()
+    const altura = 7.1, largura = 6.3, d = Math.max(altura, largura / ((w * livre.w) / h)) / (2 * Math.tan((15 * Math.PI) / 180)); this.cam.position.set(0, 0, d); this.cam.setViewOffset(w, h, -livre.x * w, 0, w, h); this.cam.updateProjectionMatrix()
     this.fundo.uniforms['prop']!.value = w / h
   }
   private quadro() {
