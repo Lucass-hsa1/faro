@@ -1,0 +1,50 @@
+{
+ "siglip2-b16-q4f16, 1 recorte(s)": {
+  "top1": "156/200",
+  "top5": "183/200",
+  "aceitos": "177/200",
+  "recusados": "30/33",
+  "tipos": {
+   "pelucia": "63/68",
+   "brinquedo": "32/35",
+   "carta": "30/38",
+   "foto-ruim": "26/54"
+  }
+ },
+ "siglip2-b16-q4f16, 2 recorte(s)": {
+  "top1": "161/200",
+  "top5": "188/200",
+  "aceitos": "187/200",
+  "recusados": "28/33",
+  "tipos": {
+   "pelucia": "61/68",
+   "brinquedo": "32/35",
+   "carta": "30/38",
+   "foto-ruim": "33/54"
+  }
+ },
+ "siglip2-b16-q8, 1 recorte(s)": {
+  "top1": "26/200",
+  "top5": "54/200",
+  "aceitos": "153/200",
+  "recusados": "16/33",
+  "tipos": {
+   "pelucia": "16/68",
+   "brinquedo": "4/35",
+   "carta": "4/38",
+   "foto-ruim": "2/54"
+  }
+ },
+ "siglip2-b16-q8, 2 recorte(s)": {
+  "top1": "20/200",
+  "top5": "45/200",
+  "aceitos": "172/200",
+  "recusados": "13/33",
+  "tipos": {
+   "pelucia": "13/68",
+   "brinquedo": "2/35",
+   "carta": "3/38",
+   "foto-ruim": "2/54"
+  }
+ }
+}

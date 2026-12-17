@@ -10,6 +10,8 @@ export interface Opcoes {
   pastaMotor?: string
   aoBaixar?: (baixado: number, total: number) => void
 }
+/** Se o primeiro recorte passar disto, o segundo é dispensado: esperar o dobro não compensa o ganho. */
+const PACIENCIA_MS = 5000
 export interface Tempos { preparo: number; modelo: number; comparacao: number; total: number }
 export interface Leitura extends Resultado { tempos: Tempos; vetor: Float32Array; recortes: { x: number; y: number; lado: number }[]; parcial: boolean }
 export const MODELO = 'onnx-community/siglip2-base-patch16-224-ONNX'
@@ -72,7 +74,8 @@ export class Reconhecedor {
       const d = performance.now(), r = comparar(this.indice, vetores)
       const e = performance.now()
       t.preparo += b - a; t.modelo += d - b; t.comparacao += e - d; t.total = e - t0
-      yield { ...r, tempos: { ...t }, vetor: vetores[0]!, recortes: cortes, parcial: i < cortes.length - 1 }
+      yield { ...r, tempos: { ...t }, vetor: vetores[0]!, recortes: cortes.slice(0, i + 1), parcial: i < cortes.length - 1 && t.total < PACIENCIA_MS }
+      if (t.total >= PACIENCIA_MS) return
     }
   }
 

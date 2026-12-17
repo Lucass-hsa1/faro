@@ -22,5 +22,41 @@
   "modeloMs": 1021,
   "fios": 4,
   "isolado": true
+ },
+ {
+  "modelo": "siglip2-b16-q4f16",
+  "perfil": "celular",
+  "modeloMB": 54.6,
+  "motorMB": 26.9,
+  "cargaMs": 13106,
+  "primeiraMs": 15625,
+  "preparoMs": 44,
+  "modeloMs": 14088,
+  "fios": 1,
+  "isolado": true
+ },
+ {
+  "modelo": "siglip2-b16-q8",
+  "perfil": "computador",
+  "modeloMB": 94.6,
+  "motorMB": 26.9,
+  "cargaMs": 3432,
+  "primeiraMs": 810,
+  "preparoMs": 14,
+  "modeloMs": 470,
+  "fios": 4,
+  "isolado": true
+ },
+ {
+  "modelo": "siglip2-b16-q8",
+  "perfil": "celular",
+  "modeloMB": 94.6,
+  "motorMB": 26.9,
+  "cargaMs": 11036,
+  "primeiraMs": 7364,
+  "preparoMs": 54,
+  "modeloMs": 6038,
+  "fios": 1,
+  "isolado": true
  }
 ]
