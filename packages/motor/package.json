@@ -1,0 +1,1 @@
+{ "name": "@faro/motor", "version": "0.1.0", "type": "module", "license": "MIT", "private": true, "description": "Busca por imagem no navegador: compara uma foto com um índice de artes, sem servidor.", "exports": { ".": "./src/index.ts", "./modelo": "./src/modelo.ts" } }

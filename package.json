@@ -1,0 +1,35 @@
+{
+  "name": "faro",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "vite app",
+    "build": "tsc --noEmit && vite build app",
+    "test": "vitest run",
+    "tipos": "tsc --noEmit",
+    "dados": "node ferramentas/dados.mjs",
+    "indice": "node ferramentas/indice.mjs",
+    "preparar": "node ferramentas/preparar.mjs"
+  },
+  "dependencies": {
+    "@faro/consulta": "^0.1.0",
+    "@faro/motor": "^0.1.0",
+    "@huggingface/transformers": "^4.3.2",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/martian-mono": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.187.0",
+    "sharp": "^0.35.6",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,1 @@
+{ "name": "@faro/consulta", "version": "0.1.0", "type": "module", "license": "MIT", "private": true, "description": "Busca em português, fraquezas e análise de time.", "exports": { ".": "./src/index.ts" } }

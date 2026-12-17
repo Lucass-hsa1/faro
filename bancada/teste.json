@@ -1,0 +1,3334 @@
+[
+ {
+  "id": "pelucia-1-2bb1d4",
+  "especie": 1,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-1-2bb1d4.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 4d50ac403eb44d71ba9c2d26217b26af"
+ },
+ {
+  "id": "pelucia-1-7714e3",
+  "especie": 1,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-1-7714e3.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 6ed5be2b71814dd8b3e372282b374ddf"
+ },
+ {
+  "id": "pelucia-2-433aef",
+  "especie": 2,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-2-433aef.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 95bd6a479c4541058f4ceda353b3e3c0"
+ },
+ {
+  "id": "pelucia-3-dac9e9",
+  "especie": 3,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-3-dac9e9.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 300c6a04006e46769bdd0190f4c831a6"
+ },
+ {
+  "id": "pelucia-3-d5a8f3",
+  "especie": 3,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-3-d5a8f3.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 52b663dc91a341c39f28d8f5b3315366"
+ },
+ {
+  "id": "pelucia-4-6a6292",
+  "especie": 4,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-4-6a6292.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 2ce9f8fdf43b4d41be57e736bf80eb8f"
+ },
+ {
+  "id": "pelucia-5-774976",
+  "especie": 5,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-5-774976.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) b9ca84affb1347088b8bede76257a2d3"
+ },
+ {
+  "id": "pelucia-6-71913d",
+  "especie": 6,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-6-71913d.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 47688c25424b4cd795cf49873f9d2a01"
+ },
+ {
+  "id": "pelucia-6-9ecd94",
+  "especie": 6,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-6-9ecd94.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) pokemon-funko-charizard_png.rf.b18e9f92426b4a8236669b312da9e8d0.jpg"
+ },
+ {
+  "id": "pelucia-8-477520",
+  "especie": 8,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-8-477520.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 2ec50a956ff84c60a3625e473a81445e"
+ },
+ {
+  "id": "pelucia-9-0a6758",
+  "especie": 9,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-9-0a6758.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) af57f2526aa74430aa9f095d913fc09c"
+ },
+ {
+  "id": "pelucia-9-cf9d90",
+  "especie": 9,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-9-cf9d90.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) f38ed2116a7e4acc9b12784e8d397411"
+ },
+ {
+  "id": "pelucia-10-aa47a8",
+  "especie": 10,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-10-aa47a8.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 8cc30fd3ad70409989c3896861793f1b"
+ },
+ {
+  "id": "pelucia-12-4e131a",
+  "especie": 12,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-12-4e131a.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 291efcf635664ffd8ad60e0b6670e9ed"
+ },
+ {
+  "id": "pelucia-12-7dfe2d",
+  "especie": 12,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-12-7dfe2d.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) butterfree-pokemon-purple-10-plush_1_15cc12c3a348e142179f5f0c975297a5"
+ },
+ {
+  "id": "pelucia-18-6beb56",
+  "especie": 18,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-18-6beb56.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 578321101e134133a902695dfbaa5063"
+ },
+ {
+  "id": "pelucia-23-de5d89",
+  "especie": 23,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-23-de5d89.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 144264-ftf29y"
+ },
+ {
+  "id": "pelucia-28-993adb",
+  "especie": 28,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-28-993adb.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 8573304fd6dc4810b1cdf19451339074"
+ },
+ {
+  "id": "pelucia-30-20308b",
+  "especie": 30,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-30-20308b.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) a4c22e01cc694f779dd0fb28ed74f12a"
+ },
+ {
+  "id": "pelucia-35-624f2b",
+  "especie": 35,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-35-624f2b.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) e4a1b7809b2d4e379cb1255d30b0a905"
+ },
+ {
+  "id": "pelucia-35-a58c49",
+  "especie": 35,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-35-a58c49.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) fa50887e541d4b6cb02a344723942241"
+ },
+ {
+  "id": "pelucia-37-12f7b3",
+  "especie": 37,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-37-12f7b3.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 07dd012d321d4bf6a32e1dda9a49dfc9"
+ },
+ {
+  "id": "pelucia-37-4c4f25",
+  "especie": 37,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-37-4c4f25.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) c7a27dd6c23c4e069a8d3fa6d5449456"
+ },
+ {
+  "id": "pelucia-38-48ddc5",
+  "especie": 38,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-38-48ddc5.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 23826ca964e64d29ab98d9cbd5d26d63"
+ },
+ {
+  "id": "pelucia-38-a4307e",
+  "especie": 38,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-38-a4307e.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 9653a25cfe9740599b15bb00729db289"
+ },
+ {
+  "id": "pelucia-39-5a8878",
+  "especie": 39,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-39-5a8878.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 51e2498ccba64ddcabb2e100684bf459"
+ },
+ {
+  "id": "pelucia-39-562285",
+  "especie": 39,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-39-562285.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) af1aaa66bb9946979732c4010f0f540f"
+ },
+ {
+  "id": "pelucia-43-838960",
+  "especie": 43,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-43-838960.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 1cdba87b33c248a3ae7dba228e179f8e"
+ },
+ {
+  "id": "pelucia-43-7070c7",
+  "especie": 43,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-43-7070c7.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 2832613232644720a2d4eabac38f5cdd"
+ },
+ {
+  "id": "pelucia-44-1fa966",
+  "especie": 44,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-44-1fa966.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 829ff835aa574acbb391a88e6d8f8771"
+ },
+ {
+  "id": "pelucia-45-7b4e7a",
+  "especie": 45,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-45-7b4e7a.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 0897ceef4db742d49fea7296de9d9b21"
+ },
+ {
+  "id": "pelucia-46-feb748",
+  "especie": 46,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-46-feb748.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 55b90fe85c0749d99e9212ba99fef2d7"
+ },
+ {
+  "id": "pelucia-48-39af44",
+  "especie": 48,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-48-39af44.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 77b3ded0bb12405486ed6c7fb037d43f"
+ },
+ {
+  "id": "pelucia-48-e811b7",
+  "especie": 48,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-48-e811b7.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) f117ff7f7e764825a36cae6aa16c2089"
+ },
+ {
+  "id": "pelucia-49-f494fd",
+  "especie": 49,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-49-f494fd.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 48b14f65a4c74d57be4f9e00163b8a87"
+ },
+ {
+  "id": "pelucia-50-6745ee",
+  "especie": 50,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-50-6745ee.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 0eda3fbcc59e4d31be07d5998c9cb8cd"
+ },
+ {
+  "id": "pelucia-52-ba999a",
+  "especie": 52,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-52-ba999a.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 3max"
+ },
+ {
+  "id": "pelucia-52-4cd6d5",
+  "especie": 52,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-52-4cd6d5.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) Pokemon-Meowth-Plush-12-in"
+ },
+ {
+  "id": "pelucia-54-b9c8ec",
+  "especie": 54,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-54-b9c8ec.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 01fbd45aec7a4161bc563540fe2b72e7"
+ },
+ {
+  "id": "pelucia-54-3125c2",
+  "especie": 54,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-54-3125c2.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 05ddefcfae444d9daffd8e9ac5ea029a"
+ },
+ {
+  "id": "pelucia-58-7a8181",
+  "especie": 58,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-58-7a8181.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 22f33e2400f647b98f714111a2ef9433"
+ },
+ {
+  "id": "pelucia-58-de45a5",
+  "especie": 58,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-58-de45a5.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 2d7043870a8843f08b3267d9c70885c3"
+ },
+ {
+  "id": "pelucia-59-abe4cc",
+  "especie": 59,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-59-abe4cc.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 91dbfa19b69345a29d055e9824665966"
+ },
+ {
+  "id": "pelucia-60-da85a9",
+  "especie": 60,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-60-da85a9.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 7a7be4aefe584151ada8b740731cb705"
+ },
+ {
+  "id": "pelucia-60-9d5e08",
+  "especie": 60,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-60-9d5e08.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) ba91de25186b4a91b13a2ff563a79dc3"
+ },
+ {
+  "id": "pelucia-61-e405e5",
+  "especie": 61,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-61-e405e5.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 2138ab8d809d4984bf721b7f6d7a357d"
+ },
+ {
+  "id": "pelucia-61-3a7270",
+  "especie": 61,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-61-3a7270.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 6e4b6ecd5d1f42b88cd37825c075e38d"
+ },
+ {
+  "id": "pelucia-63-d69088",
+  "especie": 63,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-63-d69088.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) c241146097b44c2e98ee7e473f90074a"
+ },
+ {
+  "id": "pelucia-64-8f003c",
+  "especie": 64,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-64-8f003c.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 206499ccd4f042828f36abf5ef302fa2"
+ },
+ {
+  "id": "pelucia-64-5a6e6d",
+  "especie": 64,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-64-5a6e6d.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) c2fa1b1e6a74453383706a6ec1f252e7"
+ },
+ {
+  "id": "pelucia-65-d1cfb4",
+  "especie": 65,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-65-d1cfb4.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 0f957c10591a4acebdedc5e651606239"
+ },
+ {
+  "id": "pelucia-65-1c33ad",
+  "especie": 65,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-65-1c33ad.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) dde6dba6b0204589be28d230ccef9c48"
+ },
+ {
+  "id": "pelucia-66-09db54",
+  "especie": 66,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-66-09db54.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 50972d84152d483299ab049672e2783a"
+ },
+ {
+  "id": "pelucia-66-218ef9",
+  "especie": 66,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-66-218ef9.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 5d75efd54afc4445a49d80eb2fca16c3"
+ },
+ {
+  "id": "pelucia-68-17cd33",
+  "especie": 68,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-68-17cd33.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 43f8c5af7af047c68b8ca1d21972a835"
+ },
+ {
+  "id": "pelucia-68-fe0dd3",
+  "especie": 68,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-68-fe0dd3.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 9e304540f5824210a907e5f29307fc86"
+ },
+ {
+  "id": "pelucia-71-3c123c",
+  "especie": 71,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-71-3c123c.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 70b06bc586454b129b1e7cd6479902cd"
+ },
+ {
+  "id": "pelucia-73-b0c941",
+  "especie": 73,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-73-b0c941.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 81cfbfae8b564c8992748bb08fa90319"
+ },
+ {
+  "id": "pelucia-75-52a998",
+  "especie": 75,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-75-52a998.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) f7e299f72e45419390ac894aabeedc70"
+ },
+ {
+  "id": "pelucia-77-bcaeb6",
+  "especie": 77,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-77-bcaeb6.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) ca95a0e02b4a4137bef7ad22bb0802dc"
+ },
+ {
+  "id": "pelucia-77-03dfdd",
+  "especie": 77,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-77-03dfdd.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) e0892c49f1664a049a15d7737233b7ae"
+ },
+ {
+  "id": "pelucia-78-8b6e6b",
+  "especie": 78,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-78-8b6e6b.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 20da9f2a78cf4392ab3d3525351200ae"
+ },
+ {
+  "id": "pelucia-79-2e89f9",
+  "especie": 79,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-79-2e89f9.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 50a43335ce004bd199a565719f18e749"
+ },
+ {
+  "id": "pelucia-79-04dd28",
+  "especie": 79,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-79-04dd28.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 62b7bb219e974f75ab2e263c14fb5e5a"
+ },
+ {
+  "id": "pelucia-80-5b40dc",
+  "especie": 80,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-80-5b40dc.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) Screen-Shot-2019-08-12-at-8-35-50-PM_png.rf.b652e6ec48a5072c6f8d784b7d1b51a6.jpg"
+ },
+ {
+  "id": "pelucia-80-b3b5f6",
+  "especie": 80,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-80-b3b5f6.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) Screen-Shot-2019-08-12-at-8-36-00-PM_png.rf.fd0f2b4d044f4d7521af73cec4bcc195.jpg"
+ },
+ {
+  "id": "pelucia-81-fe65fc",
+  "especie": 81,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-81-fe65fc.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) ae9cbc3346c04c88a249dc27a6b6ccde"
+ },
+ {
+  "id": "pelucia-82-fe1424",
+  "especie": 82,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-82-fe1424.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) b928d97208bc4d91abd03cf24c2e53c9"
+ },
+ {
+  "id": "pelucia-82-b5b7e6",
+  "especie": 82,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-82-b5b7e6.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) bbeefe6a718a4c8c80d5379e3d51cd1e"
+ },
+ {
+  "id": "pelucia-83-05ce69",
+  "especie": 83,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-83-05ce69.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 4fd6b53c5e7d4da6a377ca443289ab0e"
+ },
+ {
+  "id": "pelucia-86-626459",
+  "especie": 86,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-86-626459.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 92c76652f285420e94b7eb99934c3d0a"
+ },
+ {
+  "id": "pelucia-88-3a79b3",
+  "especie": 88,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-88-3a79b3.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) c6f7e6f374834d5c9f1f4af8f0adb2ca"
+ },
+ {
+  "id": "pelucia-90-5a8e53",
+  "especie": 90,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-90-5a8e53.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 94961ac7518345e78a6c91ff04ccdc58"
+ },
+ {
+  "id": "pelucia-90-a7ea14",
+  "especie": 90,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-90-a7ea14.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 98518ce9db4548e7a4663328194f9f49"
+ },
+ {
+  "id": "pelucia-92-ec61f7",
+  "especie": 92,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-92-ec61f7.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 85d5bb85d4d743ca8bcd6849b53c61f9"
+ },
+ {
+  "id": "pelucia-92-0e3672",
+  "especie": 92,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-92-0e3672.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) c5db1f9d765a4d699a5d24bc98a7389d"
+ },
+ {
+  "id": "pelucia-93-6dbd0a",
+  "especie": 93,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-93-6dbd0a.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 02fa1e7a93ce43c3ba1102236b791a5a"
+ },
+ {
+  "id": "pelucia-94-94be4b",
+  "especie": 94,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-94-94be4b.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) e05f572d39b942a982bd1afaf954f573"
+ },
+ {
+  "id": "pelucia-94-65ab08",
+  "especie": 94,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-94-65ab08.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) f60837617f9d430c896398af3bbe061b"
+ },
+ {
+  "id": "pelucia-96-6dae71",
+  "especie": 96,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-96-6dae71.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 4fc16b5bf07e4b70b19b004cfebe1be4"
+ },
+ {
+  "id": "pelucia-96-135399",
+  "especie": 96,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-96-135399.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 7f94b2eb85254fbab7673c919f2d75a8"
+ },
+ {
+  "id": "pelucia-97-700ae3",
+  "especie": 97,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-97-700ae3.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 8312c79893eb48008428f6536a80c3df"
+ },
+ {
+  "id": "pelucia-97-fc10a6",
+  "especie": 97,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-97-fc10a6.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) c038c867bf6d4811bf46f248abcb9d24"
+ },
+ {
+  "id": "pelucia-100-8a024c",
+  "especie": 100,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-100-8a024c.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 6849caa866cd4c7bae25b3533cb0f5ab"
+ },
+ {
+  "id": "pelucia-101-e61af3",
+  "especie": 101,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-101-e61af3.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 1522c4b80d784128a58684baad876ed8"
+ },
+ {
+  "id": "pelucia-102-23498b",
+  "especie": 102,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-102-23498b.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) b111af1892284da98966bfd5f00f9008"
+ },
+ {
+  "id": "pelucia-102-6e1f88",
+  "especie": 102,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-102-6e1f88.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) f092cc8ad42843558a1adac00861afb1"
+ },
+ {
+  "id": "pelucia-103-636c1f",
+  "especie": 103,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-103-636c1f.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 42e699e0857247b59dd76a4e72d17149"
+ },
+ {
+  "id": "pelucia-104-d4eda8",
+  "especie": 104,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-104-d4eda8.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 8f902d33ea9e4154b875408338accf60_jpeg.rf.3d52287231a0e42ecb9a22aed371979a.jpg"
+ },
+ {
+  "id": "pelucia-106-8bc241",
+  "especie": 106,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-106-8bc241.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 5b2f6630c1184f0fa9e0938c9d6204fd"
+ },
+ {
+  "id": "pelucia-107-9abfb5",
+  "especie": 107,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-107-9abfb5.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 5b2060383cfc4267aea46e51e970c611"
+ },
+ {
+  "id": "pelucia-107-86a01e",
+  "especie": 107,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-107-86a01e.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 6ec882c5f8624b2592015f06f403a9f6"
+ },
+ {
+  "id": "pelucia-108-0f2bde",
+  "especie": 108,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-108-0f2bde.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 49f88ab559464371ba2df265480c1e06"
+ },
+ {
+  "id": "pelucia-108-354a05",
+  "especie": 108,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-108-354a05.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 94ce9e46e034495c9d8ac27cef6adc70"
+ },
+ {
+  "id": "pelucia-109-0a8f64",
+  "especie": 109,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-109-0a8f64.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 2f14cb07fe704e4a800a52711c794587"
+ },
+ {
+  "id": "pelucia-109-5a2e86",
+  "especie": 109,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-109-5a2e86.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) dd6a7ba465dd48a5b4f0effbb2f51c17"
+ },
+ {
+  "id": "pelucia-110-be4a6f",
+  "especie": 110,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-110-be4a6f.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 5762079c803a40228b49cd8ee22844e4"
+ },
+ {
+  "id": "pelucia-110-c92cd5",
+  "especie": 110,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-110-c92cd5.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) ebdd7be3753d4dceb916aab1f416a627"
+ },
+ {
+  "id": "pelucia-113-9deb13",
+  "especie": 113,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-113-9deb13.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 7ee0870e1a5b49fdb710463014c73b2a"
+ },
+ {
+  "id": "pelucia-114-f63a4e",
+  "especie": 114,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-114-f63a4e.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 40d6ab44cfd545f9b5adc411953d35e5"
+ },
+ {
+  "id": "pelucia-114-82b8ed",
+  "especie": 114,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-114-82b8ed.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) e02dc09f4cc04f4aa48d8614ff290c69"
+ },
+ {
+  "id": "pelucia-115-326295",
+  "especie": 115,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-115-326295.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) f785a84236984b1a9be32b1180de30a4"
+ },
+ {
+  "id": "pelucia-116-7882c4",
+  "especie": 116,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-116-7882c4.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 0906f59eeaad41eaaabdc0ea8e53dd33"
+ },
+ {
+  "id": "pelucia-116-541897",
+  "especie": 116,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-116-541897.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 2641402ac3804ff8812d1735b0a508ed"
+ },
+ {
+  "id": "pelucia-117-39cd34",
+  "especie": 117,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-117-39cd34.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 920f88d4e24b4a1fa36a877c7c2d3575"
+ },
+ {
+  "id": "pelucia-117-c23d30",
+  "especie": 117,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-117-c23d30.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) fb3d5fa77eee4692a1fa3b2d728cce8c"
+ },
+ {
+  "id": "pelucia-118-a38320",
+  "especie": 118,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-118-a38320.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 7b632622ae344b159d080f1f158c4a82"
+ },
+ {
+  "id": "pelucia-118-b18923",
+  "especie": 118,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-118-b18923.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) dd2a39bec40e4ce0aa6627bc4687e591"
+ },
+ {
+  "id": "pelucia-119-b6d1bf",
+  "especie": 119,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-119-b6d1bf.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 11ce2af747774886a3f42f5147a095ff"
+ },
+ {
+  "id": "pelucia-119-8e9ae5",
+  "especie": 119,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-119-8e9ae5.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 55316aba966146e5aae002dc5c7ccdd5"
+ },
+ {
+  "id": "pelucia-120-19c9c3",
+  "especie": 120,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-120-19c9c3.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 3e1866fe584d4d90ae0f65c4859c9a84"
+ },
+ {
+  "id": "pelucia-120-4cc5fb",
+  "especie": 120,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-120-4cc5fb.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) b1dd2d0d01154094bfd72e1d833f3687"
+ },
+ {
+  "id": "pelucia-122-5bbb84",
+  "especie": 122,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-122-5bbb84.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 71cf89e81a904410be5c5de5642857cc"
+ },
+ {
+  "id": "pelucia-123-4fce50",
+  "especie": 123,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-123-4fce50.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 66363b90389c4c4faa16ca41cb986b40"
+ },
+ {
+  "id": "pelucia-124-78316d",
+  "especie": 124,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-124-78316d.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 33b8575f84024edbae4ba311424dc0c8"
+ },
+ {
+  "id": "pelucia-125-a68c30",
+  "especie": 125,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-125-a68c30.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 1a3d288cc20b42ccb3b557fe17426c6b"
+ },
+ {
+  "id": "pelucia-125-cf8d6d",
+  "especie": 125,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-125-cf8d6d.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) deb1f0591d3b4f51965368f95c17add7"
+ },
+ {
+  "id": "pelucia-127-317994",
+  "especie": 127,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-127-317994.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 15ef812d441f485cb783b439b59584f8"
+ },
+ {
+  "id": "pelucia-127-c81a31",
+  "especie": 127,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-127-c81a31.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) df1dd27c0a634250ab95f7d362c8fdd1"
+ },
+ {
+  "id": "pelucia-129-96876b",
+  "especie": 129,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-129-96876b.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) f31a7a3b6d084e55ae6bcf042e8d1399"
+ },
+ {
+  "id": "pelucia-130-8fec0e",
+  "especie": 130,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-130-8fec0e.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 03dae0c0be3d49c5a4e4d85a4c1c4c3b"
+ },
+ {
+  "id": "pelucia-131-f7889f",
+  "especie": 131,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-131-f7889f.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 03fc1a32c047457d9d5b2c0ce510e86d"
+ },
+ {
+  "id": "pelucia-131-ab00a6",
+  "especie": 131,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-131-ab00a6.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 9778397e21924680ab55b9090dc39b9a"
+ },
+ {
+  "id": "pelucia-132-25e520",
+  "especie": 132,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-132-25e520.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 5e623006ed0e4a23b72441aa8cf3e52c"
+ },
+ {
+  "id": "pelucia-133-58234b",
+  "especie": 133,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-133-58234b.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 104cab28131245ba8fbbd9775502d92e"
+ },
+ {
+  "id": "pelucia-133-77c763",
+  "especie": 133,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-133-77c763.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) f37ca5375a5e438195169aaa0d82cbb5"
+ },
+ {
+  "id": "pelucia-134-caa7a2",
+  "especie": 134,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-134-caa7a2.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) c138bc8456c74de18e272304d01afdff"
+ },
+ {
+  "id": "pelucia-134-25f725",
+  "especie": 134,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-134-25f725.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) d188c1f4edf0463b901cc140d9c20fbe"
+ },
+ {
+  "id": "pelucia-135-636499",
+  "especie": 135,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-135-636499.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 1ff975a0a48142f1b2ebf625b583e5b5"
+ },
+ {
+  "id": "pelucia-135-3a3711",
+  "especie": 135,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-135-3a3711.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) aeb022c276d94b1284501621977d8450"
+ },
+ {
+  "id": "pelucia-136-31c3dc",
+  "especie": 136,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-136-31c3dc.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 2a8b1137b12e486d8684dc9bcbf0f59a"
+ },
+ {
+  "id": "pelucia-136-83a59f",
+  "especie": 136,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-136-83a59f.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) a8194ecd1f2b42c6b708747dff7c2830"
+ },
+ {
+  "id": "pelucia-137-1466b2",
+  "especie": 137,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-137-1466b2.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 9a19c53995b149b5a51546bd80dba22e"
+ },
+ {
+  "id": "pelucia-138-a193c8",
+  "especie": 138,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-138-a193c8.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) b74b1f955e3d421a82310933f39b4df8"
+ },
+ {
+  "id": "pelucia-140-7fd0ac",
+  "especie": 140,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-140-7fd0ac.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 79537a06ec0a4cc39a55145ee7dbd5f7"
+ },
+ {
+  "id": "pelucia-140-1c2fee",
+  "especie": 140,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-140-1c2fee.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) cef8df03c66d4991bd970200917d378e"
+ },
+ {
+  "id": "pelucia-143-d4642d",
+  "especie": 143,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-143-d4642d.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 66c447f752ae404193b1eed49230f868"
+ },
+ {
+  "id": "pelucia-143-59eb03",
+  "especie": 143,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-143-59eb03.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 86f0910127404ef0ac3d9de6506a3c07"
+ },
+ {
+  "id": "pelucia-144-88bed9",
+  "especie": 144,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-144-88bed9.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 172ec3332c254283a533e96209d4f768"
+ },
+ {
+  "id": "pelucia-144-da6985",
+  "especie": 144,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-144-da6985.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 52e836cdd06449f78c76703612d4d8a3"
+ },
+ {
+  "id": "pelucia-145-2acd92",
+  "especie": 145,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-145-2acd92.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) bb7c0535e6854b7a8b7fe7a941bf155f"
+ },
+ {
+  "id": "pelucia-147-ffdde2",
+  "especie": 147,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-147-ffdde2.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 8dc4cc514db74bee9fa1c9504ef470e0_jpeg.rf.649cc6afd6ed4d4d9d6e8ead976aef76.jpg"
+ },
+ {
+  "id": "pelucia-147-f55b1d",
+  "especie": 147,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-147-f55b1d.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 93a9e26fbae54ccf8dc541fc612eb08a"
+ },
+ {
+  "id": "pelucia-148-fe303b",
+  "especie": 148,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-148-fe303b.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 0c4e816e721044e7b6955175732f04f7"
+ },
+ {
+  "id": "pelucia-148-0f3368",
+  "especie": 148,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-148-0f3368.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 2b17c4a8fbf04f089d47c8cd4ace6626"
+ },
+ {
+  "id": "pelucia-149-9bc805",
+  "especie": 149,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-149-9bc805.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 26271a4bdfea415390a1ffe640a38d9f"
+ },
+ {
+  "id": "pelucia-149-f1bf5e",
+  "especie": 149,
+  "tipo": "pelucia",
+  "arquivo": "pelucia-149-f1bf5e.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) d013679b593649f49daf9385e1b942eb"
+ },
+ {
+  "id": "brinquedo-4-744f95",
+  "especie": 4,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-4-744f95.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 3e83165adc794c52b6fed8804b3d1678"
+ },
+ {
+  "id": "brinquedo-5-91edbe",
+  "especie": 5,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-5-91edbe.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) c26d1fc9fe1c4ab787c426b0e0baa357"
+ },
+ {
+  "id": "brinquedo-6-e8fabd",
+  "especie": 6,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-6-e8fabd.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 71wCtviwyML-_AC_SL1500_"
+ },
+ {
+  "id": "brinquedo-6-028ddc",
+  "especie": 6,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-6-028ddc.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) hqdefault"
+ },
+ {
+  "id": "brinquedo-8-8e6ba0",
+  "especie": 8,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-8-8e6ba0.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 0e3d765b33414c0dbcbca488834b32ea"
+ },
+ {
+  "id": "brinquedo-9-413d3f",
+  "especie": 9,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-9-413d3f.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 1d18c0d07974465091b45383db76dda1"
+ },
+ {
+  "id": "brinquedo-11-59b6e1",
+  "especie": 11,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-11-59b6e1.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) abc2ab9953374773901a56df14d10b30"
+ },
+ {
+  "id": "brinquedo-14-c0ce79",
+  "especie": 14,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-14-c0ce79.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 0e5c22ce68b64946838f2bf7ea862839"
+ },
+ {
+  "id": "brinquedo-14-02d18a",
+  "especie": 14,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-14-02d18a.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 8ec498bf94004044b93390668a0595e6"
+ },
+ {
+  "id": "brinquedo-19-c30840",
+  "especie": 19,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-19-c30840.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) a5868ba123084ac787230ac5260a3751"
+ },
+ {
+  "id": "brinquedo-19-ae98a4",
+  "especie": 19,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-19-ae98a4.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) af0eed6963f14b4c8c8aceda59c090a7"
+ },
+ {
+  "id": "brinquedo-23-ed39f1",
+  "especie": 23,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-23-ed39f1.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) ff7398eace094621ae96f031fdaa9c37"
+ },
+ {
+  "id": "brinquedo-24-a91089",
+  "especie": 24,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-24-a91089.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 69b34d100adf4e47b05d0617d7d21fd7"
+ },
+ {
+  "id": "brinquedo-24-c18dae",
+  "especie": 24,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-24-c18dae.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) cf0c7600246e46ab81de6be0d5799a9d"
+ },
+ {
+  "id": "brinquedo-33-8728c0",
+  "especie": 33,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-33-8728c0.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) dae04152ed9447279c13062cfec174f1"
+ },
+ {
+  "id": "brinquedo-45-6232e4",
+  "especie": 45,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-45-6232e4.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) c8819974bf6a40cc924a33c02b095b79"
+ },
+ {
+  "id": "brinquedo-46-df2e7f",
+  "especie": 46,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-46-df2e7f.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 9f224865a22841bcbc337193899be349"
+ },
+ {
+  "id": "brinquedo-48-088ed0",
+  "especie": 48,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-48-088ed0.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) d7e246017c7d4e7d9d4fd6951c2f31b6"
+ },
+ {
+  "id": "brinquedo-49-90bbf7",
+  "especie": 49,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-49-90bbf7.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 376c4f7931704d8695947958989f1aea"
+ },
+ {
+  "id": "brinquedo-55-2a3f21",
+  "especie": 55,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-55-2a3f21.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 0385814553cf4bc99774e9458dc12e99"
+ },
+ {
+  "id": "brinquedo-55-494dd1",
+  "especie": 55,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-55-494dd1.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) ac15af50bf204875adb2d8ec524192c4"
+ },
+ {
+  "id": "brinquedo-63-81a697",
+  "especie": 63,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-63-81a697.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 2fd28e699b7c4208acd1637fbad5df2d_jpeg.rf.4c9e881591f3d6f32202ba694aee0857.jpg"
+ },
+ {
+  "id": "brinquedo-63-d35400",
+  "especie": 63,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-63-d35400.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 5c0ca320656b4f2fadea7aefeb80da53"
+ },
+ {
+  "id": "brinquedo-64-286787",
+  "especie": 64,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-64-286787.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 3b18f49d0e0841858a24c51df4ea26e9"
+ },
+ {
+  "id": "brinquedo-64-ca2f2a",
+  "especie": 64,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-64-ca2f2a.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) b846f38e031c4b888152dab16c55d300"
+ },
+ {
+  "id": "brinquedo-65-08687a",
+  "especie": 65,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-65-08687a.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 0cfe57a5bf674650b0de0c381df13ca0"
+ },
+ {
+  "id": "brinquedo-65-0b4bb8",
+  "especie": 65,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-65-0b4bb8.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 64527ef991ff42c6883623f263f3c2f4"
+ },
+ {
+  "id": "brinquedo-66-d332ee",
+  "especie": 66,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-66-d332ee.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) a287c3903c8545f7a15d5ac044d91e69"
+ },
+ {
+  "id": "brinquedo-66-6d6d97",
+  "especie": 66,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-66-6d6d97.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) ff4870af1d6847a5b943250213aed7f8"
+ },
+ {
+  "id": "brinquedo-67-d54dc0",
+  "especie": 67,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-67-d54dc0.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) ca47c2f8099e4299a20e1e8673226b37"
+ },
+ {
+  "id": "brinquedo-68-5f922b",
+  "especie": 68,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-68-5f922b.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 53487582f09d40be9a9868113dcc7f22"
+ },
+ {
+  "id": "brinquedo-68-2343f2",
+  "especie": 68,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-68-2343f2.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) a74e9669128c45c491c0bf95c732c75c"
+ },
+ {
+  "id": "brinquedo-77-d84a84",
+  "especie": 77,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-77-d84a84.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) cdd2d23b6edf4602a64d5244df4ff6f8"
+ },
+ {
+  "id": "brinquedo-84-e73334",
+  "especie": 84,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-84-e73334.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) e0f746325cb94a168cbaded7839da029"
+ },
+ {
+  "id": "brinquedo-87-f506c6",
+  "especie": 87,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-87-f506c6.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) aed7cc6ea45b47ea838d75af05bb9ab7"
+ },
+ {
+  "id": "brinquedo-87-5acc06",
+  "especie": 87,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-87-5acc06.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) ded17b44d59746cd86865cad823fb631"
+ },
+ {
+  "id": "brinquedo-91-4a334a",
+  "especie": 91,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-91-4a334a.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) ce68ae21dc704453b1204c4c08c82a5a"
+ },
+ {
+  "id": "brinquedo-96-283c1c",
+  "especie": 96,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-96-283c1c.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 9eb5b93ae08347e9a81b16a1cab94f21"
+ },
+ {
+  "id": "brinquedo-97-2cfee3",
+  "especie": 97,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-97-2cfee3.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) faeb1d29e52e42e99d6e22b67ab3fb14"
+ },
+ {
+  "id": "brinquedo-98-be880f",
+  "especie": 98,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-98-be880f.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 5d08343a2e1f48a0b06df1785c8b6c5e"
+ },
+ {
+  "id": "brinquedo-99-28587b",
+  "especie": 99,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-99-28587b.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 1cdd8e39754a4522a79f66f3a9e0341f"
+ },
+ {
+  "id": "brinquedo-104-2bbbbe",
+  "especie": 104,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-104-2bbbbe.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) fefbed48b15c494fb236de3cb23cc9bf"
+ },
+ {
+  "id": "brinquedo-107-fa13d4",
+  "especie": 107,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-107-fa13d4.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 860a2b2800504ae4ad0327975e5af576"
+ },
+ {
+  "id": "brinquedo-107-e8d7ba",
+  "especie": 107,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-107-e8d7ba.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) eb3667bf47a44cbfb5944b952be6b4e9"
+ },
+ {
+  "id": "brinquedo-108-148c66",
+  "especie": 108,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-108-148c66.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 828a52c0856a41508d1e1ac9dee76157"
+ },
+ {
+  "id": "brinquedo-109-b73eec",
+  "especie": 109,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-109-b73eec.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 6e56af68d7794e12bce834a729fb9476"
+ },
+ {
+  "id": "brinquedo-118-fb8cb5",
+  "especie": 118,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-118-fb8cb5.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 472651bcd3aa486c996854d761078e00"
+ },
+ {
+  "id": "brinquedo-119-26983a",
+  "especie": 119,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-119-26983a.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 5408dd11dd5b4d51b15fa982527015d9"
+ },
+ {
+  "id": "brinquedo-121-0c42a5",
+  "especie": 121,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-121-0c42a5.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 658e33ef42964ed9a654d44a6d55e632"
+ },
+ {
+  "id": "brinquedo-121-715491",
+  "especie": 121,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-121-715491.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) e556e96682794edea951e0c7d74b999f"
+ },
+ {
+  "id": "brinquedo-122-4ec89d",
+  "especie": 122,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-122-4ec89d.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 85c85d77f723454e838c772ac752c4db"
+ },
+ {
+  "id": "brinquedo-123-e4ad04",
+  "especie": 123,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-123-e4ad04.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 2eb699ec972b41a888acb9198c42974f"
+ },
+ {
+  "id": "brinquedo-123-cf02c5",
+  "especie": 123,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-123-cf02c5.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) bf65c2aab72b4c91a6f0e7aac7b8c292_jpeg.rf.3d6fa0cb2d3bea732515ef7ff7075a0d.jpg"
+ },
+ {
+  "id": "brinquedo-124-d3a863",
+  "especie": 124,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-124-d3a863.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 29d34933afef4699b3a0b4c76a129c10"
+ },
+ {
+  "id": "brinquedo-130-fda92e",
+  "especie": 130,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-130-fda92e.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 4119c353b7794cd9866fe6a6ebaab9fe"
+ },
+ {
+  "id": "brinquedo-130-5b1bf4",
+  "especie": 130,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-130-5b1bf4.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) da1d0bbfa520476fbe89f67fdd3d8118"
+ },
+ {
+  "id": "brinquedo-131-d079c9",
+  "especie": 131,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-131-d079c9.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 3818ecddd4a542f883c97293eca20c09"
+ },
+ {
+  "id": "brinquedo-140-8c8954",
+  "especie": 140,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-140-8c8954.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 732858b87f2f401e9968273dffea6b35"
+ },
+ {
+  "id": "brinquedo-141-88d39f",
+  "especie": 141,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-141-88d39f.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) f9d458ee6623447680fa20a25bba40e2"
+ },
+ {
+  "id": "brinquedo-143-c90a43",
+  "especie": 143,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-143-c90a43.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 3163ec5c0fdb4fda8654ba2c7089169a"
+ },
+ {
+  "id": "brinquedo-144-434808",
+  "especie": 144,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-144-434808.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) af2bb12b61a1494791a684c9e1e06cc0"
+ },
+ {
+  "id": "brinquedo-148-c80552",
+  "especie": 148,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-148-c80552.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 8a8b0b87d95943aabf9bbf2ecca9e293"
+ },
+ {
+  "id": "brinquedo-148-789a7a",
+  "especie": 148,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-148-789a7a.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) d3175858a5cb4f80990e30b6bf6548cb"
+ },
+ {
+  "id": "brinquedo-150-e87b50",
+  "especie": 150,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-150-e87b50.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 5ccf8ee118f545aeb4960e228edfcb80"
+ },
+ {
+  "id": "brinquedo-151-760e65",
+  "especie": 151,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-151-760e65.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) ca3316bf0e444c2db768f533352719dd"
+ },
+ {
+  "id": "brinquedo-151-9605af",
+  "especie": 151,
+  "tipo": "brinquedo",
+  "arquivo": "brinquedo-151-9605af.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) f8ad8b1bf52e4f4099fd3cad1c46915b"
+ },
+ {
+  "id": "desenho-3-f4a781",
+  "especie": 3,
+  "tipo": "desenho",
+  "arquivo": "desenho-3-f4a781.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 08fca4e72c03422996a025b7bb243705"
+ },
+ {
+  "id": "desenho-3-0a5ff1",
+  "especie": 3,
+  "tipo": "desenho",
+  "arquivo": "desenho-3-0a5ff1.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 3bb1895bcc7b4049828e2a236dc664f2"
+ },
+ {
+  "id": "desenho-22-1468e6",
+  "especie": 22,
+  "tipo": "desenho",
+  "arquivo": "desenho-22-1468e6.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 1ee9e3518cbf47f099a6bc84df5fb220"
+ },
+ {
+  "id": "desenho-37-33814d",
+  "especie": 37,
+  "tipo": "desenho",
+  "arquivo": "desenho-37-33814d.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 12ae3978ddf544a697003326f8aa0449"
+ },
+ {
+  "id": "desenho-95-a23d93",
+  "especie": 95,
+  "tipo": "desenho",
+  "arquivo": "desenho-95-a23d93.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) a445ddff0c6640a381e2da954f117e88"
+ },
+ {
+  "id": "desenho-121-950199",
+  "especie": 121,
+  "tipo": "desenho",
+  "arquivo": "desenho-121-950199.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 4842bf59063e46c5aeefb23b0511c295"
+ },
+ {
+  "id": "carta-1-f3911d",
+  "especie": 1,
+  "tipo": "carta",
+  "arquivo": "carta-1-f3911d.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 0bb1c1f1aa5d4316857f47e52f7f5557"
+ },
+ {
+  "id": "carta-2-0d350b",
+  "especie": 2,
+  "tipo": "carta",
+  "arquivo": "carta-2-0d350b.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 12e8fec79243492bafd83c16212e79c2"
+ },
+ {
+  "id": "carta-5-71299c",
+  "especie": 5,
+  "tipo": "carta",
+  "arquivo": "carta-5-71299c.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 84a09c85a4c84d2c9fb198fdeb834f58"
+ },
+ {
+  "id": "carta-6-c87ae3",
+  "especie": 6,
+  "tipo": "carta",
+  "arquivo": "carta-6-c87ae3.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 34d01002bbaa4de6a63dff03a1183be7"
+ },
+ {
+  "id": "carta-9-f74c81",
+  "especie": 9,
+  "tipo": "carta",
+  "arquivo": "carta-9-f74c81.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) be9b5d97e6a045c8980b674141b0cc12"
+ },
+ {
+  "id": "carta-10-91adb5",
+  "especie": 10,
+  "tipo": "carta",
+  "arquivo": "carta-10-91adb5.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) bc5e2f091a5f4a68bd01fb93c4068f07"
+ },
+ {
+  "id": "carta-13-6037dc",
+  "especie": 13,
+  "tipo": "carta",
+  "arquivo": "carta-13-6037dc.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 1a5b88e1f1414f7799dc66d76372090c"
+ },
+ {
+  "id": "carta-14-4992c0",
+  "especie": 14,
+  "tipo": "carta",
+  "arquivo": "carta-14-4992c0.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) b464c7fba3f440e3a909b6bcaedf8afb"
+ },
+ {
+  "id": "carta-17-2f7945",
+  "especie": 17,
+  "tipo": "carta",
+  "arquivo": "carta-17-2f7945.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) e8c9f5c155e441489b812788ab90f68d"
+ },
+ {
+  "id": "carta-18-ddf40e",
+  "especie": 18,
+  "tipo": "carta",
+  "arquivo": "carta-18-ddf40e.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 4890a5504008497cb66cb4ce1474fdaf"
+ },
+ {
+  "id": "carta-21-38dfa3",
+  "especie": 21,
+  "tipo": "carta",
+  "arquivo": "carta-21-38dfa3.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) fbb4de79577a4ffda783fc7371d95925"
+ },
+ {
+  "id": "carta-22-499fdd",
+  "especie": 22,
+  "tipo": "carta",
+  "arquivo": "carta-22-499fdd.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 46cf2351493448d286a73813021b7dca"
+ },
+ {
+  "id": "carta-25-7930ee",
+  "especie": 25,
+  "tipo": "carta",
+  "arquivo": "carta-25-7930ee.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 9e315cea4c944136a9b1f30b2018e6dd"
+ },
+ {
+  "id": "carta-26-83609d",
+  "especie": 26,
+  "tipo": "carta",
+  "arquivo": "carta-26-83609d.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) f949059052d843fa89a52598f59d3d8c"
+ },
+ {
+  "id": "carta-30-33a6de",
+  "especie": 30,
+  "tipo": "carta",
+  "arquivo": "carta-30-33a6de.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 2d83ea31025b42258ee8c9de09be657b"
+ },
+ {
+  "id": "carta-31-f92e37",
+  "especie": 31,
+  "tipo": "carta",
+  "arquivo": "carta-31-f92e37.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 255e25d585a649eca112c3bed3c11bb4"
+ },
+ {
+  "id": "carta-35-b2f859",
+  "especie": 35,
+  "tipo": "carta",
+  "arquivo": "carta-35-b2f859.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 196bd52a0089460ba32cb58eb89f52fe"
+ },
+ {
+  "id": "carta-36-aa23a7",
+  "especie": 36,
+  "tipo": "carta",
+  "arquivo": "carta-36-aa23a7.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 32c9af85d73c4283b92cdf55597932b0"
+ },
+ {
+  "id": "carta-39-7ca599",
+  "especie": 39,
+  "tipo": "carta",
+  "arquivo": "carta-39-7ca599.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 9d13a79cf9a944febfe1ede08655e834"
+ },
+ {
+  "id": "carta-40-5009fb",
+  "especie": 40,
+  "tipo": "carta",
+  "arquivo": "carta-40-5009fb.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) dc8d676095e047bd92131a06a1e832bc"
+ },
+ {
+  "id": "carta-43-d3a4f4",
+  "especie": 43,
+  "tipo": "carta",
+  "arquivo": "carta-43-d3a4f4.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 43195502bd4c4cc686975c07d1b1a0ed"
+ },
+ {
+  "id": "carta-44-a79f11",
+  "especie": 44,
+  "tipo": "carta",
+  "arquivo": "carta-44-a79f11.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) c46cbb2dbaa244029a64689ce59a9ce0"
+ },
+ {
+  "id": "carta-47-6356e6",
+  "especie": 47,
+  "tipo": "carta",
+  "arquivo": "carta-47-6356e6.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 9986638444b04292b9dd2cb8874d1a71"
+ },
+ {
+  "id": "carta-48-a93e35",
+  "especie": 48,
+  "tipo": "carta",
+  "arquivo": "carta-48-a93e35.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 34898698d10e493dbcf301c805b7ff01"
+ },
+ {
+  "id": "carta-51-f177d3",
+  "especie": 51,
+  "tipo": "carta",
+  "arquivo": "carta-51-f177d3.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) db93b81cb40141939dfe3aefe82c207d"
+ },
+ {
+  "id": "carta-52-55c66f",
+  "especie": 52,
+  "tipo": "carta",
+  "arquivo": "carta-52-55c66f.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 87313"
+ },
+ {
+  "id": "carta-55-c3f6a5",
+  "especie": 55,
+  "tipo": "carta",
+  "arquivo": "carta-55-c3f6a5.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 1069d84db5ac43d28ca51270468c045b"
+ },
+ {
+  "id": "carta-56-1e758c",
+  "especie": 56,
+  "tipo": "carta",
+  "arquivo": "carta-56-1e758c.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 55681c35d2604ea38c57a7cb6f910f95"
+ },
+ {
+  "id": "carta-59-b68263",
+  "especie": 59,
+  "tipo": "carta",
+  "arquivo": "carta-59-b68263.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 6b246a54400c4a74bc0d758651132d27"
+ },
+ {
+  "id": "carta-60-de56bb",
+  "especie": 60,
+  "tipo": "carta",
+  "arquivo": "carta-60-de56bb.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 258d05b1213f495dabfed24e26fb3182"
+ },
+ {
+  "id": "carta-63-338267",
+  "especie": 63,
+  "tipo": "carta",
+  "arquivo": "carta-63-338267.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 7b9859252d9346f6b3e7bc46d423c116"
+ },
+ {
+  "id": "carta-64-176073",
+  "especie": 64,
+  "tipo": "carta",
+  "arquivo": "carta-64-176073.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 3f844aaa6ee4435bbcd4cdbdddce2a21"
+ },
+ {
+  "id": "carta-67-d7acaf",
+  "especie": 67,
+  "tipo": "carta",
+  "arquivo": "carta-67-d7acaf.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 5e4b0664c7864807a6ea0328bcb392fe"
+ },
+ {
+  "id": "carta-68-9bb75f",
+  "especie": 68,
+  "tipo": "carta",
+  "arquivo": "carta-68-9bb75f.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 177b9cfbe78b4faab0a3702aa167c159"
+ },
+ {
+  "id": "carta-71-b234ad",
+  "especie": 71,
+  "tipo": "carta",
+  "arquivo": "carta-71-b234ad.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) d5ea5b3a82344530a20a81714f0bf5a6"
+ },
+ {
+  "id": "carta-72-da4847",
+  "especie": 72,
+  "tipo": "carta",
+  "arquivo": "carta-72-da4847.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 80f5cbf673ff41b5861cb247334b5c88"
+ },
+ {
+  "id": "carta-75-201e15",
+  "especie": 75,
+  "tipo": "carta",
+  "arquivo": "carta-75-201e15.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) d013b221c5ca4fa7844f8655c4f3b616"
+ },
+ {
+  "id": "carta-76-d98c27",
+  "especie": 76,
+  "tipo": "carta",
+  "arquivo": "carta-76-d98c27.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 7397cded975d4536aac58ae5ca777c1c"
+ },
+ {
+  "id": "carta-79-74ae49",
+  "especie": 79,
+  "tipo": "carta",
+  "arquivo": "carta-79-74ae49.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) e39febaf56e54d7bbdde276515ced50b"
+ },
+ {
+  "id": "carta-80-21c22b",
+  "especie": 80,
+  "tipo": "carta",
+  "arquivo": "carta-80-21c22b.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 3dcf5dcadcc2480dbf8d197da8d158a2"
+ },
+ {
+  "id": "carta-83-51df29",
+  "especie": 83,
+  "tipo": "carta",
+  "arquivo": "carta-83-51df29.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 38b2a8c41abe4d11885ef7ea54e53fe1"
+ },
+ {
+  "id": "carta-84-00b6d4",
+  "especie": 84,
+  "tipo": "carta",
+  "arquivo": "carta-84-00b6d4.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) e577c33be5d74412bac8811f6637f764"
+ },
+ {
+  "id": "carta-87-8a41db",
+  "especie": 87,
+  "tipo": "carta",
+  "arquivo": "carta-87-8a41db.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 088e5a2f97c6439b98cf4e33afc8716d"
+ },
+ {
+  "id": "carta-88-c48bc8",
+  "especie": 88,
+  "tipo": "carta",
+  "arquivo": "carta-88-c48bc8.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) acbb12542e2e4fe292a79e236b60a56f"
+ },
+ {
+  "id": "carta-91-27f51e",
+  "especie": 91,
+  "tipo": "carta",
+  "arquivo": "carta-91-27f51e.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 8fd3bf4e517040c398f98e66154d920c"
+ },
+ {
+  "id": "carta-92-0f6fa0",
+  "especie": 92,
+  "tipo": "carta",
+  "arquivo": "carta-92-0f6fa0.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 7c595c434d064fa0bbe0fcc6f61c5af6"
+ },
+ {
+  "id": "carta-95-abe6c3",
+  "especie": 95,
+  "tipo": "carta",
+  "arquivo": "carta-95-abe6c3.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 6e84ed32d64c45308a33f215fccc2c75"
+ },
+ {
+  "id": "carta-96-2abd1e",
+  "especie": 96,
+  "tipo": "carta",
+  "arquivo": "carta-96-2abd1e.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) e7847edf3bb041d4911431f752d8606e"
+ },
+ {
+  "id": "carta-99-4dc2b1",
+  "especie": 99,
+  "tipo": "carta",
+  "arquivo": "carta-99-4dc2b1.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 39730132e4894b98bf8647cf229fc71a"
+ },
+ {
+  "id": "carta-100-7caac8",
+  "especie": 100,
+  "tipo": "carta",
+  "arquivo": "carta-100-7caac8.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 9dd01f46d17e45abb86a5dd47eb916eb"
+ },
+ {
+  "id": "carta-103-8c1a10",
+  "especie": 103,
+  "tipo": "carta",
+  "arquivo": "carta-103-8c1a10.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 881beaf92626475b8ac47df810764f0b"
+ },
+ {
+  "id": "carta-104-d96ee5",
+  "especie": 104,
+  "tipo": "carta",
+  "arquivo": "carta-104-d96ee5.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) adb3af1a83584db49b599997ee85ee64"
+ },
+ {
+  "id": "carta-107-8c9a89",
+  "especie": 107,
+  "tipo": "carta",
+  "arquivo": "carta-107-8c9a89.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 8a159d0756cb47cba64e4c2181e87128"
+ },
+ {
+  "id": "carta-108-d8b4d3",
+  "especie": 108,
+  "tipo": "carta",
+  "arquivo": "carta-108-d8b4d3.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) dff609b353c74f3187089914487df252"
+ },
+ {
+  "id": "carta-111-2caef6",
+  "especie": 111,
+  "tipo": "carta",
+  "arquivo": "carta-111-2caef6.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 2945ed974a1947f29c8e939cde3455e2"
+ },
+ {
+  "id": "carta-112-ecd8bf",
+  "especie": 112,
+  "tipo": "carta",
+  "arquivo": "carta-112-ecd8bf.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 70fd9224b9e84850958d50ebc1fb0d32"
+ },
+ {
+  "id": "carta-115-23ec5c",
+  "especie": 115,
+  "tipo": "carta",
+  "arquivo": "carta-115-23ec5c.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 4953f3f657c34bf385c96aa65c356809"
+ },
+ {
+  "id": "carta-116-d85e94",
+  "especie": 116,
+  "tipo": "carta",
+  "arquivo": "carta-116-d85e94.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 28f0ff55d49145f58ee66881d6347dcb"
+ },
+ {
+  "id": "carta-119-00bfbb",
+  "especie": 119,
+  "tipo": "carta",
+  "arquivo": "carta-119-00bfbb.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 0cce006aee5e499c89cd1961f5fda4eb"
+ },
+ {
+  "id": "carta-120-0a928c",
+  "especie": 120,
+  "tipo": "carta",
+  "arquivo": "carta-120-0a928c.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) cb81a38407a241dbb4ae91568cb7dbf8"
+ },
+ {
+  "id": "carta-123-756f56",
+  "especie": 123,
+  "tipo": "carta",
+  "arquivo": "carta-123-756f56.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 4f913be6f4b34f0e91549ba47b964dd0"
+ },
+ {
+  "id": "carta-124-3f5fdf",
+  "especie": 124,
+  "tipo": "carta",
+  "arquivo": "carta-124-3f5fdf.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) b4eedf82e2fe48e19f73653784992fd4"
+ },
+ {
+  "id": "carta-127-cd24de",
+  "especie": 127,
+  "tipo": "carta",
+  "arquivo": "carta-127-cd24de.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 0a3e50cc0c454d1ba47191acd74dd7a4"
+ },
+ {
+  "id": "carta-128-3cfe87",
+  "especie": 128,
+  "tipo": "carta",
+  "arquivo": "carta-128-3cfe87.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 06113aa14e8a4da59c4f965acc7de224"
+ },
+ {
+  "id": "carta-131-edd4ce",
+  "especie": 131,
+  "tipo": "carta",
+  "arquivo": "carta-131-edd4ce.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 3dab3dc3c7284eccb0380e7f7846e297"
+ },
+ {
+  "id": "carta-132-4a0118",
+  "especie": 132,
+  "tipo": "carta",
+  "arquivo": "carta-132-4a0118.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 9cbc0a54c3cf439ab298c2e3e6371436"
+ },
+ {
+  "id": "carta-135-647463",
+  "especie": 135,
+  "tipo": "carta",
+  "arquivo": "carta-135-647463.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 6acf956e971846209b3eb02407d2a3d4"
+ },
+ {
+  "id": "carta-136-16fbed",
+  "especie": 136,
+  "tipo": "carta",
+  "arquivo": "carta-136-16fbed.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 519675cbc08044628a7201cf376c1e21"
+ },
+ {
+  "id": "carta-139-b8a8e7",
+  "especie": 139,
+  "tipo": "carta",
+  "arquivo": "carta-139-b8a8e7.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 12a31ed7b91747d88e129795e07df3f4"
+ },
+ {
+  "id": "carta-140-50aea4",
+  "especie": 140,
+  "tipo": "carta",
+  "arquivo": "carta-140-50aea4.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 28212d647a2c4ac2aa213e82b2670544"
+ },
+ {
+  "id": "carta-143-a62ea3",
+  "especie": 143,
+  "tipo": "carta",
+  "arquivo": "carta-143-a62ea3.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 978b4c931a074fb3a1383c6147029a8b"
+ },
+ {
+  "id": "carta-144-5488eb",
+  "especie": 144,
+  "tipo": "carta",
+  "arquivo": "carta-144-5488eb.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 75e6a3babf894ccb94a006d0bbb383a1"
+ },
+ {
+  "id": "carta-147-e4c9fb",
+  "especie": 147,
+  "tipo": "carta",
+  "arquivo": "carta-147-e4c9fb.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 0f1fadb82e564fcd929dadd909d16115"
+ },
+ {
+  "id": "carta-148-1859f8",
+  "especie": 148,
+  "tipo": "carta",
+  "arquivo": "carta-148-1859f8.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 9a98450ea37c4bcfb8179a3b94e90783"
+ },
+ {
+  "id": "carta-151-44c127",
+  "especie": 151,
+  "tipo": "carta",
+  "arquivo": "carta-151-44c127.png",
+  "fonte": "https://huggingface.co/datasets/keremberke/pokemon-classification (só uso local; autoria das fotos não informada) 80f3a73e5e084cd4ada14d98650c4274"
+ },
+ {
+  "id": "nao-51712876",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-51712876.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Hoss_Cartwright_Bonanza_action_figure_(28982565670).jpg"
+ },
+ {
+  "id": "nao-51712877",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-51712877.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Pa_Cartwright_Bonanza_action_figure_(28971641090).jpg"
+ },
+ {
+  "id": "nao-58777210",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-58777210.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:MET_23_225_56_a_O1_sf.jpg"
+ },
+ {
+  "id": "nao-117487557",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-117487557.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Toys_for_Kids_19.jpg"
+ },
+ {
+  "id": "nao-34605880",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-34605880.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Monkey_selfie_with_a_stroopwafel.jpg"
+ },
+ {
+  "id": "nao-39110702",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-39110702.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Ubud_Bali_Girl-with-selfie-stick-01.jpg"
+ },
+ {
+  "id": "nao-41087962",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-41087962.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Selfie_Chania.jpg"
+ },
+ {
+  "id": "nao-64909224",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-64909224.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:3D_selfie_in_1-20_scale_as_received_from_Shapeways,_the_printer_company_for_Madurodam%27s_Fantasitron_IMG_4557_FRD.jpg"
+ },
+ {
+  "id": "nao-22283125",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-22283125.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Handmade_teddy_bear.jpg"
+ },
+ {
+  "id": "nao-41208714",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-41208714.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg"
+ },
+ {
+  "id": "nao-42770681",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-42770681.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Comercio_de_peluches_en_Lima,_Per%C3%BA,_2015-07-28,_DD_47.JPG"
+ },
+ {
+  "id": "nao-72755318",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-72755318.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Teddy-Express.jpg"
+ },
+ {
+  "id": "nao-1236079",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-1236079.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Mug_and_Torus_morph.gif"
+ },
+ {
+  "id": "nao-74761684",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-74761684.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Coffee_in_a_mug_clip_art.png"
+ },
+ {
+  "id": "nao-118662991",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-118662991.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:IBM_merchandising_coffee_mug_with_company_logo.jpg"
+ },
+ {
+  "id": "nao-124269909",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-124269909.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Coffee_Mug_on_table_with_creamer.jpg"
+ },
+ {
+  "id": "nao-16210207",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-16210207.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Small_boy_with_a_pet_dog_singing_in_unison.jpg"
+ },
+ {
+  "id": "nao-68104290",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-68104290.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Mrs._Patrick_Campbell,_actress,_full-length_portrait,_seated_at_small_table,_facing_slightly_right,_holding_pet_dog_LCCN90707463.jpg"
+ },
+ {
+  "id": "nao-91990523",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-91990523.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Nathaniel_Hone_I_(1718-1784)_(attributed_to)_-_Portrait_of_an_Unknown_Young_Girl_with_a_Pet_Dog_-_337046_-_National_Trust.jpg"
+ },
+ {
+  "id": "nao-12127693",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-12127693.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg"
+ },
+ {
+  "id": "nao-69305076",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-69305076.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Cat_House_cat_01.jpg"
+ },
+ {
+  "id": "nao-69305077",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-69305077.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Cat_House_cat_02.jpg"
+ },
+ {
+  "id": "nao-11231147",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-11231147.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Leonardo_da_vinci,_Study_of_St_Anne,_Mary,_the_Christ_Child_and_the_lamb.jpg"
+ },
+ {
+  "id": "nao-11231152",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-11231152.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci,_Study_for_the_Madonna_of_the_Cat_(recto).jpg"
+ },
+ {
+  "id": "nao-60936209",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-60936209.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:A_Hawker_Showing_an_Animal_in_a_Cage_to_a_Woman_and_Her_Child_MET_SF-1975-1-798r.jpg"
+ },
+ {
+  "id": "nao-61145500",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-61145500.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Two_satyrs_and_a_faun_seated_to_right_watching_two_child_satyrs_and_another_satyr_with_an_child_on_his_shoulders_dance_to_left,_a_round_composition,_from_%27Six_animal_subjects%27_(Six_sujets_d%27animaux)_MET_DP827820.jpg"
+ },
+ {
+  "id": "nao-46515478",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-46515478.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Nike_SB_Dunk_High_MF_Doom.jpg"
+ },
+ {
+  "id": "nao-46527779",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-46527779.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Nike_SB_Dunk_High_MF_Doom_edited.jpg"
+ },
+ {
+  "id": "nao-57617104",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-57617104.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Reebok_Royal_Glide_Ripple_Clip_shoe.jpg"
+ },
+ {
+  "id": "nao-79804888",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-79804888.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:A_Vans_Sneaker_On_The_Side.jpg"
+ },
+ {
+  "id": "nao-57576603",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-57576603.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Hand_holding_playing_cards-4530227761.jpg"
+ },
+ {
+  "id": "nao-60281152",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-60281152.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:L%27Europe_from_playing_cards_%22Jeu_d%27Or%22_MET_DP861989.jpg"
+ },
+ {
+  "id": "nao-2637848",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-2637848.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:QWERTY_keyboard.jpg"
+ },
+ {
+  "id": "nao-30343877",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-30343877.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg"
+ },
+ {
+  "id": "nao-83718228",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-83718228.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Wireless_Computer_Keyboard.jpg"
+ },
+ {
+  "id": "nao-86753808",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-86753808.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Turkish_Q_computer_keyboard.jpg"
+ },
+ {
+  "id": "nao-39803132",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-39803132.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Aloe_ferox_in_pot_D150326.jpg"
+ },
+ {
+  "id": "nao-58427255",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-58427255.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Aloe_ferox_in_pot_D170405.jpg"
+ },
+ {
+  "id": "nao-118011925",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-118011925.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Epipremnum_aureum_(Marble_Queen)_houseplant_(2).png"
+ },
+ {
+  "id": "nao-148667841",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-148667841.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Dragon_Tree_in_a_ceramic_pot_2.jpg"
+ },
+ {
+  "id": "nao-115049656",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-115049656.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Peking_Rabbits_Pet_shop-20131231-RM-110142.jpg"
+ },
+ {
+  "id": "nao-128699382",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-128699382.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Peaches_the_rabbit_02.jpg"
+ },
+ {
+  "id": "nao-128699384",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-128699384.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Peaches_the_rabbit_03.jpg"
+ },
+ {
+  "id": "nao-128699386",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-128699386.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Peaches_the_rabbit_04.jpg"
+ },
+ {
+  "id": "nao-10518111",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-10518111.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Amigurumi_graduate.jpg"
+ },
+ {
+  "id": "nao-53243268",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-53243268.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Amigurumi-bear.jpg"
+ },
+ {
+  "id": "nao-106309234",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-106309234.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Amigurumi_Cactus.jpg"
+ },
+ {
+  "id": "nao-372337",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-372337.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Eq_it-na_pizza-margherita_sep2005_sml.jpg"
+ },
+ {
+  "id": "nao-86224895",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-86224895.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Pizza_with_juice.jpg"
+ },
+ {
+  "id": "nao-103379333",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-103379333.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Pizza_15.jpg"
+ },
+ {
+  "id": "nao-106092414",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-106092414.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Vegetarian_Pizza.jpg"
+ },
+ {
+  "id": "nao-7374372",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-7374372.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:African_boy_transporting_fodder_by_bicycle_edit.jpg"
+ },
+ {
+  "id": "nao-27666560",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-27666560.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Bicycle_reflections.jpg"
+ },
+ {
+  "id": "nao-46433264",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-46433264.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Raleigh_lady%27s_loop_frame_bicycle_1930s.jpg"
+ },
+ {
+  "id": "nao-49008672",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-49008672.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Commuting_by_bicycle.jpg"
+ },
+ {
+  "id": "nao-80611330",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-80611330.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Military_backpack_01.jpg"
+ },
+ {
+  "id": "nao-80619479",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-80619479.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Plecak_Hiker_50_L_HiMountain.jpg"
+ },
+ {
+  "id": "nao-108964100",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-108964100.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:A_backpack_with_trekking_poles_and_shoes.jpg"
+ },
+ {
+  "id": "nao-113623402",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-113623402.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Backpack_small.jpg"
+ },
+ {
+  "id": "nao-7427034",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-7427034.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Ara_ararauna_Luc_Viatour.jpg"
+ },
+ {
+  "id": "nao-38218687",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-38218687.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Orange-winged_parrots_(Amazona_amazonica_tobagensis).jpg"
+ },
+ {
+  "id": "nao-40585847",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-40585847.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Rotkehlchenportrait_aus_ca._1_Meter_Entfernung.jpg"
+ },
+ {
+  "id": "nao-40623368",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-40623368.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Red_Fan_Parrot_Endangered_Species_with_ID_ring_on_leg.jpg"
+ },
+ {
+  "id": "nao-10690742",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-10690742.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Pleo_2.jpg"
+ },
+ {
+  "id": "nao-26097123",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-26097123.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Dinosaur_models_Kiu_Kajam.jpg"
+ },
+ {
+  "id": "nao-49502757",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-49502757.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Toy_Story_Hotel.jpg"
+ },
+ {
+  "id": "nao-97401907",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-97401907.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Dinosaur_art_car_(11562752674).jpg"
+ },
+ {
+  "id": "nao-121229213",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-121229213.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Untitled_Watercolour_Child_with_stuffed_rabbit.jpg"
+ },
+ {
+  "id": "nao-116224660",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-116224660.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Praha_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD,_LEGO_model_03.jpg"
+ },
+ {
+  "id": "nao-116224662",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-116224662.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Praha_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD,_LEGO_model_02.jpg"
+ },
+ {
+  "id": "nao-116224663",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-116224663.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Praha_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD,_LEGO_model_01.jpg"
+ },
+ {
+  "id": "nao-82043538",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-82043538.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Edward_Bashaw,_Kitchen_Chair,_c._1940,_NGA_16586.jpg"
+ },
+ {
+  "id": "nao-82139099",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-82139099.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Rosa_Burger,_Kitchen_Chair,_c._1935,_NGA_16441.jpg"
+ },
+ {
+  "id": "nao-82139106",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-82139106.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Rosa_Burger,_Kitchen_Chair,_c._1935,_NGA_16442.jpg"
+ },
+ {
+  "id": "nao-82141225",
+  "especie": null,
+  "tipo": "nao-pokemon",
+  "arquivo": "nao-82141225.png",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Sydney_Roberts,_Kitchen_Chair,_c._1940,_NGA_16644.jpg"
+ },
+ {
+  "id": "ruim-pelucia-1-2bb1d4",
+  "especie": 1,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-1-2bb1d4.png",
+  "fonte": "simulada a partir de pelucia-1-2bb1d4"
+ },
+ {
+  "id": "ruim-pelucia-2-433aef",
+  "especie": 2,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-2-433aef.png",
+  "fonte": "simulada a partir de pelucia-2-433aef"
+ },
+ {
+  "id": "ruim-pelucia-3-d5a8f3",
+  "especie": 3,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-3-d5a8f3.png",
+  "fonte": "simulada a partir de pelucia-3-d5a8f3"
+ },
+ {
+  "id": "ruim-pelucia-5-774976",
+  "especie": 5,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-5-774976.png",
+  "fonte": "simulada a partir de pelucia-5-774976"
+ },
+ {
+  "id": "ruim-pelucia-6-9ecd94",
+  "especie": 6,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-6-9ecd94.png",
+  "fonte": "simulada a partir de pelucia-6-9ecd94"
+ },
+ {
+  "id": "ruim-pelucia-9-0a6758",
+  "especie": 9,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-9-0a6758.png",
+  "fonte": "simulada a partir de pelucia-9-0a6758"
+ },
+ {
+  "id": "ruim-pelucia-10-aa47a8",
+  "especie": 10,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-10-aa47a8.png",
+  "fonte": "simulada a partir de pelucia-10-aa47a8"
+ },
+ {
+  "id": "ruim-pelucia-12-7dfe2d",
+  "especie": 12,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-12-7dfe2d.png",
+  "fonte": "simulada a partir de pelucia-12-7dfe2d"
+ },
+ {
+  "id": "ruim-pelucia-23-de5d89",
+  "especie": 23,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-23-de5d89.png",
+  "fonte": "simulada a partir de pelucia-23-de5d89"
+ },
+ {
+  "id": "ruim-pelucia-30-20308b",
+  "especie": 30,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-30-20308b.png",
+  "fonte": "simulada a partir de pelucia-30-20308b"
+ },
+ {
+  "id": "ruim-pelucia-35-a58c49",
+  "especie": 35,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-35-a58c49.png",
+  "fonte": "simulada a partir de pelucia-35-a58c49"
+ },
+ {
+  "id": "ruim-pelucia-37-4c4f25",
+  "especie": 37,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-37-4c4f25.png",
+  "fonte": "simulada a partir de pelucia-37-4c4f25"
+ },
+ {
+  "id": "ruim-pelucia-38-a4307e",
+  "especie": 38,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-38-a4307e.png",
+  "fonte": "simulada a partir de pelucia-38-a4307e"
+ },
+ {
+  "id": "ruim-pelucia-39-562285",
+  "especie": 39,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-39-562285.png",
+  "fonte": "simulada a partir de pelucia-39-562285"
+ },
+ {
+  "id": "ruim-pelucia-43-7070c7",
+  "especie": 43,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-43-7070c7.png",
+  "fonte": "simulada a partir de pelucia-43-7070c7"
+ },
+ {
+  "id": "ruim-pelucia-45-7b4e7a",
+  "especie": 45,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-45-7b4e7a.png",
+  "fonte": "simulada a partir de pelucia-45-7b4e7a"
+ },
+ {
+  "id": "ruim-pelucia-48-39af44",
+  "especie": 48,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-48-39af44.png",
+  "fonte": "simulada a partir de pelucia-48-39af44"
+ },
+ {
+  "id": "ruim-pelucia-49-f494fd",
+  "especie": 49,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-49-f494fd.png",
+  "fonte": "simulada a partir de pelucia-49-f494fd"
+ },
+ {
+  "id": "ruim-pelucia-52-ba999a",
+  "especie": 52,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-52-ba999a.png",
+  "fonte": "simulada a partir de pelucia-52-ba999a"
+ },
+ {
+  "id": "ruim-pelucia-54-b9c8ec",
+  "especie": 54,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-54-b9c8ec.png",
+  "fonte": "simulada a partir de pelucia-54-b9c8ec"
+ },
+ {
+  "id": "ruim-pelucia-58-7a8181",
+  "especie": 58,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-58-7a8181.png",
+  "fonte": "simulada a partir de pelucia-58-7a8181"
+ },
+ {
+  "id": "ruim-pelucia-59-abe4cc",
+  "especie": 59,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-59-abe4cc.png",
+  "fonte": "simulada a partir de pelucia-59-abe4cc"
+ },
+ {
+  "id": "ruim-pelucia-60-9d5e08",
+  "especie": 60,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-60-9d5e08.png",
+  "fonte": "simulada a partir de pelucia-60-9d5e08"
+ },
+ {
+  "id": "ruim-pelucia-61-3a7270",
+  "especie": 61,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-61-3a7270.png",
+  "fonte": "simulada a partir de pelucia-61-3a7270"
+ },
+ {
+  "id": "ruim-pelucia-64-8f003c",
+  "especie": 64,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-64-8f003c.png",
+  "fonte": "simulada a partir de pelucia-64-8f003c"
+ },
+ {
+  "id": "ruim-pelucia-65-d1cfb4",
+  "especie": 65,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-65-d1cfb4.png",
+  "fonte": "simulada a partir de pelucia-65-d1cfb4"
+ },
+ {
+  "id": "ruim-pelucia-66-09db54",
+  "especie": 66,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-66-09db54.png",
+  "fonte": "simulada a partir de pelucia-66-09db54"
+ },
+ {
+  "id": "ruim-pelucia-68-17cd33",
+  "especie": 68,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-68-17cd33.png",
+  "fonte": "simulada a partir de pelucia-68-17cd33"
+ },
+ {
+  "id": "ruim-pelucia-71-3c123c",
+  "especie": 71,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-71-3c123c.png",
+  "fonte": "simulada a partir de pelucia-71-3c123c"
+ },
+ {
+  "id": "ruim-pelucia-75-52a998",
+  "especie": 75,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-75-52a998.png",
+  "fonte": "simulada a partir de pelucia-75-52a998"
+ },
+ {
+  "id": "ruim-pelucia-77-03dfdd",
+  "especie": 77,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-77-03dfdd.png",
+  "fonte": "simulada a partir de pelucia-77-03dfdd"
+ },
+ {
+  "id": "ruim-pelucia-79-2e89f9",
+  "especie": 79,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-79-2e89f9.png",
+  "fonte": "simulada a partir de pelucia-79-2e89f9"
+ },
+ {
+  "id": "ruim-pelucia-80-5b40dc",
+  "especie": 80,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-80-5b40dc.png",
+  "fonte": "simulada a partir de pelucia-80-5b40dc"
+ },
+ {
+  "id": "ruim-pelucia-81-fe65fc",
+  "especie": 81,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-81-fe65fc.png",
+  "fonte": "simulada a partir de pelucia-81-fe65fc"
+ },
+ {
+  "id": "ruim-pelucia-82-b5b7e6",
+  "especie": 82,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-82-b5b7e6.png",
+  "fonte": "simulada a partir de pelucia-82-b5b7e6"
+ },
+ {
+  "id": "ruim-pelucia-86-626459",
+  "especie": 86,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-86-626459.png",
+  "fonte": "simulada a partir de pelucia-86-626459"
+ },
+ {
+  "id": "ruim-pelucia-90-5a8e53",
+  "especie": 90,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-90-5a8e53.png",
+  "fonte": "simulada a partir de pelucia-90-5a8e53"
+ },
+ {
+  "id": "ruim-pelucia-92-ec61f7",
+  "especie": 92,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-92-ec61f7.png",
+  "fonte": "simulada a partir de pelucia-92-ec61f7"
+ },
+ {
+  "id": "ruim-pelucia-93-6dbd0a",
+  "especie": 93,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-93-6dbd0a.png",
+  "fonte": "simulada a partir de pelucia-93-6dbd0a"
+ },
+ {
+  "id": "ruim-pelucia-94-65ab08",
+  "especie": 94,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-94-65ab08.png",
+  "fonte": "simulada a partir de pelucia-94-65ab08"
+ },
+ {
+  "id": "ruim-pelucia-96-135399",
+  "especie": 96,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-96-135399.png",
+  "fonte": "simulada a partir de pelucia-96-135399"
+ },
+ {
+  "id": "ruim-pelucia-97-fc10a6",
+  "especie": 97,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-97-fc10a6.png",
+  "fonte": "simulada a partir de pelucia-97-fc10a6"
+ },
+ {
+  "id": "ruim-pelucia-101-e61af3",
+  "especie": 101,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-101-e61af3.png",
+  "fonte": "simulada a partir de pelucia-101-e61af3"
+ },
+ {
+  "id": "ruim-pelucia-102-6e1f88",
+  "especie": 102,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-102-6e1f88.png",
+  "fonte": "simulada a partir de pelucia-102-6e1f88"
+ },
+ {
+  "id": "ruim-pelucia-104-d4eda8",
+  "especie": 104,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-104-d4eda8.png",
+  "fonte": "simulada a partir de pelucia-104-d4eda8"
+ },
+ {
+  "id": "ruim-pelucia-107-9abfb5",
+  "especie": 107,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-107-9abfb5.png",
+  "fonte": "simulada a partir de pelucia-107-9abfb5"
+ },
+ {
+  "id": "ruim-pelucia-108-0f2bde",
+  "especie": 108,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-108-0f2bde.png",
+  "fonte": "simulada a partir de pelucia-108-0f2bde"
+ },
+ {
+  "id": "ruim-pelucia-109-0a8f64",
+  "especie": 109,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-109-0a8f64.png",
+  "fonte": "simulada a partir de pelucia-109-0a8f64"
+ },
+ {
+  "id": "ruim-pelucia-110-be4a6f",
+  "especie": 110,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-110-be4a6f.png",
+  "fonte": "simulada a partir de pelucia-110-be4a6f"
+ },
+ {
+  "id": "ruim-pelucia-113-9deb13",
+  "especie": 113,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-113-9deb13.png",
+  "fonte": "simulada a partir de pelucia-113-9deb13"
+ },
+ {
+  "id": "ruim-pelucia-114-82b8ed",
+  "especie": 114,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-114-82b8ed.png",
+  "fonte": "simulada a partir de pelucia-114-82b8ed"
+ },
+ {
+  "id": "ruim-pelucia-116-7882c4",
+  "especie": 116,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-116-7882c4.png",
+  "fonte": "simulada a partir de pelucia-116-7882c4"
+ },
+ {
+  "id": "ruim-pelucia-117-39cd34",
+  "especie": 117,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-117-39cd34.png",
+  "fonte": "simulada a partir de pelucia-117-39cd34"
+ },
+ {
+  "id": "ruim-pelucia-118-a38320",
+  "especie": 118,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-118-a38320.png",
+  "fonte": "simulada a partir de pelucia-118-a38320"
+ },
+ {
+  "id": "ruim-pelucia-119-b6d1bf",
+  "especie": 119,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-119-b6d1bf.png",
+  "fonte": "simulada a partir de pelucia-119-b6d1bf"
+ },
+ {
+  "id": "ruim-pelucia-120-19c9c3",
+  "especie": 120,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-120-19c9c3.png",
+  "fonte": "simulada a partir de pelucia-120-19c9c3"
+ },
+ {
+  "id": "ruim-pelucia-122-5bbb84",
+  "especie": 122,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-122-5bbb84.png",
+  "fonte": "simulada a partir de pelucia-122-5bbb84"
+ },
+ {
+  "id": "ruim-pelucia-124-78316d",
+  "especie": 124,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-124-78316d.png",
+  "fonte": "simulada a partir de pelucia-124-78316d"
+ },
+ {
+  "id": "ruim-pelucia-125-cf8d6d",
+  "especie": 125,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-125-cf8d6d.png",
+  "fonte": "simulada a partir de pelucia-125-cf8d6d"
+ },
+ {
+  "id": "ruim-pelucia-127-c81a31",
+  "especie": 127,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-127-c81a31.png",
+  "fonte": "simulada a partir de pelucia-127-c81a31"
+ },
+ {
+  "id": "ruim-pelucia-130-8fec0e",
+  "especie": 130,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-130-8fec0e.png",
+  "fonte": "simulada a partir de pelucia-130-8fec0e"
+ },
+ {
+  "id": "ruim-pelucia-131-ab00a6",
+  "especie": 131,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-131-ab00a6.png",
+  "fonte": "simulada a partir de pelucia-131-ab00a6"
+ },
+ {
+  "id": "ruim-pelucia-133-58234b",
+  "especie": 133,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-133-58234b.png",
+  "fonte": "simulada a partir de pelucia-133-58234b"
+ },
+ {
+  "id": "ruim-pelucia-134-caa7a2",
+  "especie": 134,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-134-caa7a2.png",
+  "fonte": "simulada a partir de pelucia-134-caa7a2"
+ },
+ {
+  "id": "ruim-pelucia-135-636499",
+  "especie": 135,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-135-636499.png",
+  "fonte": "simulada a partir de pelucia-135-636499"
+ },
+ {
+  "id": "ruim-pelucia-136-31c3dc",
+  "especie": 136,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-136-31c3dc.png",
+  "fonte": "simulada a partir de pelucia-136-31c3dc"
+ },
+ {
+  "id": "ruim-pelucia-137-1466b2",
+  "especie": 137,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-137-1466b2.png",
+  "fonte": "simulada a partir de pelucia-137-1466b2"
+ },
+ {
+  "id": "ruim-pelucia-140-7fd0ac",
+  "especie": 140,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-140-7fd0ac.png",
+  "fonte": "simulada a partir de pelucia-140-7fd0ac"
+ },
+ {
+  "id": "ruim-pelucia-143-d4642d",
+  "especie": 143,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-143-d4642d.png",
+  "fonte": "simulada a partir de pelucia-143-d4642d"
+ },
+ {
+  "id": "ruim-pelucia-144-88bed9",
+  "especie": 144,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-144-88bed9.png",
+  "fonte": "simulada a partir de pelucia-144-88bed9"
+ },
+ {
+  "id": "ruim-pelucia-145-2acd92",
+  "especie": 145,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-145-2acd92.png",
+  "fonte": "simulada a partir de pelucia-145-2acd92"
+ },
+ {
+  "id": "ruim-pelucia-147-f55b1d",
+  "especie": 147,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-147-f55b1d.png",
+  "fonte": "simulada a partir de pelucia-147-f55b1d"
+ },
+ {
+  "id": "ruim-pelucia-148-0f3368",
+  "especie": 148,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-148-0f3368.png",
+  "fonte": "simulada a partir de pelucia-148-0f3368"
+ },
+ {
+  "id": "ruim-pelucia-149-f1bf5e",
+  "especie": 149,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-pelucia-149-f1bf5e.png",
+  "fonte": "simulada a partir de pelucia-149-f1bf5e"
+ },
+ {
+  "id": "ruim-brinquedo-5-91edbe",
+  "especie": 5,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-5-91edbe.png",
+  "fonte": "simulada a partir de brinquedo-5-91edbe"
+ },
+ {
+  "id": "ruim-brinquedo-6-028ddc",
+  "especie": 6,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-6-028ddc.png",
+  "fonte": "simulada a partir de brinquedo-6-028ddc"
+ },
+ {
+  "id": "ruim-brinquedo-9-413d3f",
+  "especie": 9,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-9-413d3f.png",
+  "fonte": "simulada a partir de brinquedo-9-413d3f"
+ },
+ {
+  "id": "ruim-brinquedo-14-c0ce79",
+  "especie": 14,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-14-c0ce79.png",
+  "fonte": "simulada a partir de brinquedo-14-c0ce79"
+ },
+ {
+  "id": "ruim-brinquedo-19-c30840",
+  "especie": 19,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-19-c30840.png",
+  "fonte": "simulada a partir de brinquedo-19-c30840"
+ },
+ {
+  "id": "ruim-brinquedo-23-ed39f1",
+  "especie": 23,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-23-ed39f1.png",
+  "fonte": "simulada a partir de brinquedo-23-ed39f1"
+ },
+ {
+  "id": "ruim-brinquedo-24-c18dae",
+  "especie": 24,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-24-c18dae.png",
+  "fonte": "simulada a partir de brinquedo-24-c18dae"
+ },
+ {
+  "id": "ruim-brinquedo-45-6232e4",
+  "especie": 45,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-45-6232e4.png",
+  "fonte": "simulada a partir de brinquedo-45-6232e4"
+ },
+ {
+  "id": "ruim-brinquedo-48-088ed0",
+  "especie": 48,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-48-088ed0.png",
+  "fonte": "simulada a partir de brinquedo-48-088ed0"
+ },
+ {
+  "id": "ruim-brinquedo-55-2a3f21",
+  "especie": 55,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-55-2a3f21.png",
+  "fonte": "simulada a partir de brinquedo-55-2a3f21"
+ },
+ {
+  "id": "ruim-brinquedo-63-81a697",
+  "especie": 63,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-63-81a697.png",
+  "fonte": "simulada a partir de brinquedo-63-81a697"
+ },
+ {
+  "id": "ruim-brinquedo-64-286787",
+  "especie": 64,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-64-286787.png",
+  "fonte": "simulada a partir de brinquedo-64-286787"
+ },
+ {
+  "id": "ruim-brinquedo-65-08687a",
+  "especie": 65,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-65-08687a.png",
+  "fonte": "simulada a partir de brinquedo-65-08687a"
+ },
+ {
+  "id": "ruim-brinquedo-66-d332ee",
+  "especie": 66,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-66-d332ee.png",
+  "fonte": "simulada a partir de brinquedo-66-d332ee"
+ },
+ {
+  "id": "ruim-brinquedo-67-d54dc0",
+  "especie": 67,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-67-d54dc0.png",
+  "fonte": "simulada a partir de brinquedo-67-d54dc0"
+ },
+ {
+  "id": "ruim-brinquedo-68-2343f2",
+  "especie": 68,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-68-2343f2.png",
+  "fonte": "simulada a partir de brinquedo-68-2343f2"
+ },
+ {
+  "id": "ruim-brinquedo-84-e73334",
+  "especie": 84,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-84-e73334.png",
+  "fonte": "simulada a partir de brinquedo-84-e73334"
+ },
+ {
+  "id": "ruim-brinquedo-87-5acc06",
+  "especie": 87,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-87-5acc06.png",
+  "fonte": "simulada a partir de brinquedo-87-5acc06"
+ },
+ {
+  "id": "ruim-brinquedo-96-283c1c",
+  "especie": 96,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-96-283c1c.png",
+  "fonte": "simulada a partir de brinquedo-96-283c1c"
+ },
+ {
+  "id": "ruim-brinquedo-98-be880f",
+  "especie": 98,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-98-be880f.png",
+  "fonte": "simulada a partir de brinquedo-98-be880f"
+ },
+ {
+  "id": "ruim-brinquedo-104-2bbbbe",
+  "especie": 104,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-104-2bbbbe.png",
+  "fonte": "simulada a partir de brinquedo-104-2bbbbe"
+ },
+ {
+  "id": "ruim-brinquedo-107-e8d7ba",
+  "especie": 107,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-107-e8d7ba.png",
+  "fonte": "simulada a partir de brinquedo-107-e8d7ba"
+ },
+ {
+  "id": "ruim-brinquedo-109-b73eec",
+  "especie": 109,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-109-b73eec.png",
+  "fonte": "simulada a partir de brinquedo-109-b73eec"
+ },
+ {
+  "id": "ruim-brinquedo-119-26983a",
+  "especie": 119,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-119-26983a.png",
+  "fonte": "simulada a partir de brinquedo-119-26983a"
+ },
+ {
+  "id": "ruim-brinquedo-121-715491",
+  "especie": 121,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-121-715491.png",
+  "fonte": "simulada a partir de brinquedo-121-715491"
+ },
+ {
+  "id": "ruim-brinquedo-123-e4ad04",
+  "especie": 123,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-123-e4ad04.png",
+  "fonte": "simulada a partir de brinquedo-123-e4ad04"
+ },
+ {
+  "id": "ruim-brinquedo-124-d3a863",
+  "especie": 124,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-124-d3a863.png",
+  "fonte": "simulada a partir de brinquedo-124-d3a863"
+ },
+ {
+  "id": "ruim-brinquedo-130-5b1bf4",
+  "especie": 130,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-130-5b1bf4.png",
+  "fonte": "simulada a partir de brinquedo-130-5b1bf4"
+ },
+ {
+  "id": "ruim-brinquedo-140-8c8954",
+  "especie": 140,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-140-8c8954.png",
+  "fonte": "simulada a partir de brinquedo-140-8c8954"
+ },
+ {
+  "id": "ruim-brinquedo-143-c90a43",
+  "especie": 143,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-143-c90a43.png",
+  "fonte": "simulada a partir de brinquedo-143-c90a43"
+ },
+ {
+  "id": "ruim-brinquedo-148-c80552",
+  "especie": 148,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-148-c80552.png",
+  "fonte": "simulada a partir de brinquedo-148-c80552"
+ },
+ {
+  "id": "ruim-brinquedo-150-e87b50",
+  "especie": 150,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-150-e87b50.png",
+  "fonte": "simulada a partir de brinquedo-150-e87b50"
+ },
+ {
+  "id": "ruim-brinquedo-151-9605af",
+  "especie": 151,
+  "tipo": "foto-ruim",
+  "arquivo": "ruim-brinquedo-151-9605af.png",
+  "fonte": "simulada a partir de brinquedo-151-9605af"
+ }
+]

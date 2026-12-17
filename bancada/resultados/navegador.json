@@ -1,0 +1,26 @@
+[
+ {
+  "modelo": "clip-b32-q4f16",
+  "perfil": "computador",
+  "modeloMB": 53.3,
+  "motorMB": 26.9,
+  "cargaMs": 6906,
+  "primeiraMs": 2157,
+  "preparoMs": 26,
+  "modeloMs": 1366,
+  "fios": 4,
+  "isolado": true
+ },
+ {
+  "modelo": "siglip2-b16-q4f16",
+  "perfil": "computador",
+  "modeloMB": 54.6,
+  "motorMB": 26.9,
+  "cargaMs": 3793,
+  "primeiraMs": 1571,
+  "preparoMs": 10,
+  "modeloMs": 1021,
+  "fios": 4,
+  "isolado": true
+ }
+]

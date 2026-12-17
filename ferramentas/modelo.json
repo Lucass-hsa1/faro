@@ -1,0 +1,10 @@
+{
+  "modelo": "onnx-community/siglip2-base-patch16-224-ONNX",
+  "licenca": "Apache-2.0",
+  "revisao": "dedd1e35000301332db9d8d769b3c0f9d5af72ad",
+  "arquivos": {
+    "config.json": "e43a9f7692d3819886a82cb2097048258d444f123c67d37ec825f9345b019cf2",
+    "preprocessor_config.json": "9b36b57ebaf20f09bf4c22100ccc21877ea6bfe5aead0c00c59f8af8ccefacfc",
+    "onnx/vision_model_q4f16.onnx": "a0740d409b91ba59c273efa530b238efcf603fd968c7940bf313f071a5de27ed"
+  }
+}
