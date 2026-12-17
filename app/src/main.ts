@@ -173,7 +173,7 @@ document.addEventListener('click', (e) => {
   const b = (e.target as HTMLElement).closest<HTMLElement>('button'); if (!b) return; const d = b.dataset
   if (d['modo']) { clique(); if (d['modo'] === 'camera') void ligarCamera(); else trocarModo(d['modo'] as Modo) }
   else if (d['estilo']) trocarEstilo(d['estilo'] as Estilo)
-  else if (d['id']) { const id = Number(d['id']); if (modo === 'time') { const ok = mudarTime(id); void abrirFicha(id, { manterModo: true }); desenharTime(ok ? '' : 'O time já tem 6. Tire alguém antes.') } else void abrirFicha(id, { gritar: true }) }
+  else if (d['id']) { const id = Number(d['id']); if (modo === 'time') { const ok = mudarTime(id); void abrirFicha(id, { manterModo: true }); desenharTime(ok ? '' : 'O time já tem 6. Tire alguém antes.') } else { void abrirFicha(id, { gritar: true }); if (matchMedia('(max-width:860px)').matches) scrollTo({ top: 0, behavior: 'smooth' }) } }
   else if (d['ir']) void abrirFicha(Number(d['ir']), { gritar: true })
   else if (d['op']) responder(Number(d['op']))
   else if (d['tira']) { mudarTime(Number(d['tira'])); desenharTime() }

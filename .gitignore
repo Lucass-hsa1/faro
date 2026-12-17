@@ -5,3 +5,4 @@ dist/
 .env*
 app/public/modelo/
 app/public/motor/
+capturas/

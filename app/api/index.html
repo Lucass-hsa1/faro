@@ -1,1 +1,29 @@
-<!doctype html><title>API</title>
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>API do %nome%</title><meta name="description" content="Use os dados, a busca e o reconhecimento por imagem do %nome% no seu projeto."><link rel="icon" href="/icone.svg" type="image/svg+xml"></head>
+<body>
+<header><a href="../">%nome%</a><nav><a href="#consulta">Consulta</a><a href="#componente">Componente</a><a href="#motor">Motor de imagem</a><a href="#regras">Regras de uso</a></nav></header>
+<main>
+<h1>Ponha o %nome% no seu projeto</h1>
+<p class="abre">São três peças que funcionam separadas: dados prontos em JSON, um componente para colar em qualquer página e o motor que reconhece imagens no aparelho de quem usa. Sem chave e sem cadastro.</p>
+<section id="consulta"><h2>Consulta</h2><p>Arquivos JSON estáticos, liberados para qualquer site. A especificação está em <a href="../api/v1/openapi.json">openapi.json</a>.</p>
+<table><tr><th>Endereço</th><th>O que traz</th></tr><tr><td><code>/api/v1/pokemon.json</code></td><td>Os 151, com tipos, atributos, cor, altura, peso e links das artes</td></tr><tr><td><code>/api/v1/pokemon/{id}.json</code></td><td>A ficha completa, com golpes e evoluções</td></tr><tr><td><code>/api/v1/tipos.json</code></td><td>Quanto cada tipo rende contra os outros; o que não aparece vale 1</td></tr></table>
+<h3>Experimente</h3><div class="prova"><textarea id="codigo" spellcheck="false" rows="4" aria-label="Código do exemplo"></textarea><div><button data-ex="0">Uma ficha</button><button data-ex="1">Os mais rápidos</button><button data-ex="2">Fraquezas</button><button id="rodar">Rodar</button></div><pre id="saida" aria-live="polite">O resultado aparece aqui.</pre></div></section>
+<section id="componente"><h2>Componente</h2><p>Uma linha de script e a etiqueta. Serve em HTML puro, React, Vue ou o que você usar.</p>
+<pre>&lt;script type="module" src="%site%componente.js"&gt;&lt;/script&gt;
+
+&lt;faro-ficha numero="25" estilo="pixel"&gt;&lt;/faro-ficha&gt;
+&lt;faro-aparelho style="height: 720px"&gt;&lt;/faro-aparelho&gt;</pre><p>O <code>estilo</code> aceita <code>pixel</code>, <code>ilustracao</code> ou <code>3d</code>. Estes são de verdade:</p><div class="vitrine"><faro-ficha numero="25" estilo="pixel"></faro-ficha><faro-ficha numero="94" estilo="ilustracao"></faro-ficha><faro-ficha numero="130" estilo="3d"></faro-ficha></div></section>
+<section id="motor"><h2>Motor de imagem</h2><p>O pacote <code>packages/motor</code> não sabe o que é Pokémon: recebe um índice de artes e uma foto, e devolve os mais parecidos. Dá para montar um índice de selos, vinis ou peças do seu estoque. Hoje ele é usado direto do <a href="%repositorio%">repositório</a>; ainda não está no npm.</p>
+<pre>import { Reconhecedor } from '@faro/motor/modelo'
+
+const leitor = await Reconhecedor.criar({ indice: '/indice/gen1.bin', pastaMotor: '/motor/' })
+for await (const r of leitor.ler(await createImageBitmap(arquivo))) {
+  console.log(r.parcial, r.reconhecido, r.candidatos[0], r.tempos)
+}</pre><p>A leitura chega em até duas etapas: um primeiro palpite e a resposta final. A foto nunca sai do aparelho.</p>
+<h3>Busca, fraquezas e time</h3><pre>import { buscar, fraquezas, analisarTime } from '@faro/consulta'
+
+buscar('um de fogo que voa e é rápido', pokemon, tipos.ataque).resultados
+fraquezas(tipos.ataque, ['fogo', 'voador']).fraco   // pedra 4×, água 2×, elétrico 2×</pre></section>
+<section id="regras"><h2>Regras de uso</h2><ul><li>O código é aberto, licença MIT. Os nomes, as artes e os sons não são: pertencem à Nintendo, Creatures e Game Freak.</li><li>Os links de arte apontam para a <a href="https://pokeapi.co">PokéAPI</a>. Guarde em cache e não baixe tudo a cada visita.</li><li>A versão fica no endereço (<code>v1</code>). Mudança que quebre algo sai como <code>v2</code>.</li></ul></section>
+</main><footer>Projeto de fã, sem fins lucrativos e sem ligação com Nintendo, Creatures ou Game Freak.</footer>
+<script type="module" src="/src/api.ts"></script></body></html>

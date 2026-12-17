@@ -1,0 +1,248 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "API do Faro",
+  "version": "1.0.0",
+  "description": "Consulta aos 151 primeiros Pokémon em português. Arquivos estáticos, sem chave e sem limite próprio. Projeto de fã, sem ligação com Nintendo, Creatures ou Game Freak."
+ },
+ "servers": [
+  {
+   "url": "https://lucasaraujo-dev.com/faro/api/v1"
+  }
+ ],
+ "paths": {
+  "/pokemon.json": {
+   "get": {
+    "summary": "Lista dos 151, sem golpes nem evoluções",
+    "responses": {
+     "200": {
+      "description": "Lista",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "versao": {
+           "type": "integer"
+          },
+          "total": {
+           "type": "integer"
+          },
+          "pokemon": {
+           "type": "array",
+           "items": {
+            "$ref": "#/components/schemas/Resumo"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/pokemon/{id}.json": {
+   "get": {
+    "summary": "Ficha completa",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 151
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Ficha",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Ficha"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Número fora de 1 a 151"
+     }
+    }
+   }
+  },
+  "/tipos.json": {
+   "get": {
+    "summary": "Tabela de ataque entre os 18 tipos. O que não aparece vale 1.",
+    "responses": {
+     "200": {
+      "description": "Tabela",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "versao": {
+           "type": "integer"
+          },
+          "tipos": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "ataque": {
+           "type": "object",
+           "additionalProperties": {
+            "type": "object",
+            "additionalProperties": {
+             "type": "number"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "schemas": {
+   "Resumo": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 151
+     },
+     "slug": {
+      "type": "string"
+     },
+     "nome": {
+      "type": "string"
+     },
+     "tipos": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "altura": {
+      "type": "number",
+      "description": "metros"
+     },
+     "peso": {
+      "type": "number",
+      "description": "quilos"
+     },
+     "cor": {
+      "type": "string"
+     },
+     "lendario": {
+      "type": "boolean"
+     },
+     "atributos": {
+      "type": "object",
+      "properties": {
+       "vida": {
+        "type": "integer"
+       },
+       "ataque": {
+        "type": "integer"
+       },
+       "defesa": {
+        "type": "integer"
+       },
+       "ataqueEspecial": {
+        "type": "integer"
+       },
+       "defesaEspecial": {
+        "type": "integer"
+       },
+       "velocidade": {
+        "type": "integer"
+       }
+      }
+     },
+     "arte": {
+      "type": "object",
+      "description": "Links da fonte pública; nenhuma imagem é hospedada aqui",
+      "properties": {
+       "pixel": {
+        "type": "string"
+       },
+       "ilustracao": {
+        "type": "string"
+       },
+       "3d": {
+        "type": "string"
+       }
+      }
+     },
+     "som": {
+      "type": "string"
+     }
+    }
+   },
+   "Ficha": {
+    "allOf": [
+     {
+      "$ref": "#/components/schemas/Resumo"
+     },
+     {
+      "type": "object",
+      "properties": {
+       "evolucoes": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "de": {
+           "type": "integer"
+          },
+          "para": {
+           "type": "integer"
+          },
+          "como": {
+           "type": "string"
+          }
+         }
+        }
+       },
+       "golpes": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "nome": {
+           "type": "string"
+          },
+          "tipo": {
+           "type": "string"
+          },
+          "nivel": {
+           "type": "integer"
+          },
+          "poder": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          }
+         }
+        }
+       }
+      }
+     }
+    ]
+   }
+  }
+ }
+}

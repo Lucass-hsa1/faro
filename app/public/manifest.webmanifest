@@ -1,0 +1,25 @@
+{
+ "name": "Faro",
+ "short_name": "Faro",
+ "description": "Aponte a câmera. Ele descobre quem é.",
+ "lang": "pt-BR",
+ "start_url": "/faro/",
+ "scope": "/faro/",
+ "display": "standalone",
+ "background_color": "#f0b98c",
+ "theme_color": "#0d4f4c",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

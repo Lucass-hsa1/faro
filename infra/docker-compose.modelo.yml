@@ -1,0 +1,29 @@
+services:
+  web:
+    image: nginx:alpine
+    container_name: __SLUG__
+    restart: unless-stopped
+    mem_limit: 96m
+    cpus: 0.5
+    volumes:
+      - ./site:/srv/__SLUG__:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - coolify
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=coolify
+      - traefik.http.routers.__SLUG__-http.entryPoints=http
+      - traefik.http.routers.__SLUG__-http.middlewares=redirect-to-https
+      - traefik.http.routers.__SLUG__-http.rule=(Host(`lucasaraujo-dev.com`) || Host(`www.lucasaraujo-dev.com`)) && (Path(`/__SLUG__`) || PathPrefix(`/__SLUG__/`))
+      - traefik.http.routers.__SLUG__-http.service=__SLUG__
+      - traefik.http.routers.__SLUG__-https.entryPoints=https
+      - traefik.http.routers.__SLUG__-https.rule=(Host(`lucasaraujo-dev.com`) || Host(`www.lucasaraujo-dev.com`)) && (Path(`/__SLUG__`) || PathPrefix(`/__SLUG__/`))
+      - traefik.http.routers.__SLUG__-https.service=__SLUG__
+      - traefik.http.routers.__SLUG__-https.tls=true
+      - traefik.http.routers.__SLUG__-https.tls.certresolver=letsencrypt
+      - traefik.http.services.__SLUG__.loadbalancer.server.port=80
+
+networks:
+  coolify:
+    external: true

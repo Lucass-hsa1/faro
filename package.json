@@ -14,7 +14,7 @@
     "tipos": "tsc --noEmit",
     "dados": "node ferramentas/dados.mjs",
     "indice": "node ferramentas/indice.mjs",
-    "preparar": "node ferramentas/preparar.mjs"
+    "preparar": "node ferramentas/preparar.mjs", "extras": "node ferramentas/extras.mjs"
   },
   "dependencies": {
     "@faro/consulta": "^0.1.0",
