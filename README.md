@@ -1,5 +1,7 @@
 # Faro
 
+**[Abrir o Faro](https://lucasaraujo-dev.com/faro/)**
+
 **Aponte a câmera para uma pelúcia, um brinquedo, uma carta ou um desenho, e ele diz qual dos 151 primeiros Pokémon é.** A IA roda no seu aparelho. A foto não é enviada.
 
 Projeto de fã, sem fins lucrativos e sem ligação com Nintendo, Creatures ou Game Freak. Veja [AVISOS.md](AVISOS.md).
